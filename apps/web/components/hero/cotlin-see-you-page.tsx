@@ -2,7 +2,7 @@ import React from 'react'
 
 import Cotlin from 'public/assets/cotlin-section/cotlin-emotions.svg'
 import SeeYou from 'public/assets/footer-section/see-you.svg'
-import Lottie from 'react-lottie'
+import Lottie from 'components/ClientLottie'
 import AnimationData from 'public/lotties/cotlin-footer.json'
 
 const CotlinSeeYouPage = () => {

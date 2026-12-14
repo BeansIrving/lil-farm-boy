@@ -7,7 +7,7 @@ import Cotlin from 'public/assets/cotlin-section/cotlin-emotions.svg'
 import CotlinDescription from 'public/assets/cotlin-section/who-is-cotlin-description.svg'
 import CotlinDescriptionMobile from 'public/assets/cotlin-section/who-is-cotlin-mobile.svg'
 
-import Lottie from 'react-lottie'
+import Lottie from 'components/ClientLottie'
 import animData from 'public/lotties/cotlin-all-emotions.json'
 
 const CotlinHeroPage = () => {

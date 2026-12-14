@@ -6,7 +6,7 @@ import LFBTokenDesc from 'public/assets/lilpass-section/lfb-token-description.sv
 import gsap, { Power1, Power2, Power4 } from 'gsap'
 import Link from 'next/link'
 
-import Lottie from 'react-lottie'
+import Lottie from 'components/ClientLottie'
 import AnimationData from 'public/lotties/lfb-token.json'
 
 const LilPassPage = () => {
