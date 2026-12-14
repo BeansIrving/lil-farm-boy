@@ -1,0 +1,16 @@
+{
+  "extends": "tsconfig/react-library.json",
+  "compilerOptions": {
+    "baseUrl": ".",
+    "noEmit": true,
+    "plugins": [
+      {
+        "name": "next"
+      }
+    ],
+    "lib": ["ES2017", "DOM"],
+    "resolveJsonModule": true
+  },
+  "include": [".", "../../apps/tools/components/TwitterButtons.tsx"],
+  "exclude": ["dist", "build", "node_modules"]
+}

@@ -1,0 +1,62 @@
+specVersion: 0.0.5
+schema:
+  file: ./schema.graphql
+dataSources:
+  - kind: ethereum
+    name: ProofOfFund
+    network: mainnet
+    source:
+      address: '0x4163e2c0517a79319014C3B1db8C3Db44d5aDCD5'
+      abi: ProofOfFund
+      startBlock: 16876887
+    mapping:
+      kind: ethereum/events
+      apiVersion: 0.0.7
+      language: wasm/assemblyscript
+      entities:
+        # - AdminChanged
+        # - BeaconUpgraded
+        # - Upgraded
+        # - OwnershipTransferred
+        - fundsDeposited
+        - fundsRequested
+        - fundsWithdrawn
+        - fundRequestSigned
+        - fundRequestCancelled
+        - signerRequested
+        - signerAdded
+        - signerRequestSigned
+        - signerRequestCancelled
+      abis:
+        # - name: Proxy
+        #   file: ./abis/Proxy.json
+        - name: ProofOfFund
+          file: ./abis/ProofOfFund.json
+      eventHandlers:
+        # - event: AdminChanged(address,address)
+        #   handler: handleAdminChanged
+        # - event: BeaconUpgraded(indexed address)
+        #   handler: handleBeaconUpgraded
+        # - event: Upgraded(indexed address)
+        #   handler: handleUpgraded
+        # - event: OwnershipTransferred(indexed address,indexed address)
+        #   handler: handleOwnershipTransferred
+        - event: fundsDeposited(indexed address,indexed string,uint256,indexed string)
+          handler: handleFundsDeposited
+        - event: fundsRequested(indexed address,indexed string,uint8,uint256,indexed string)
+          handler: handleFundsRequested
+        - event: fundsWithdrawn(indexed uint8,uint256)
+          handler: handleFundsWithdrawn
+        - event: fundRequestSigned(indexed address,bool)
+          handler: handleFundRequestSigned
+        - event: fundRequestCancelled(uint256)
+          handler: handleFundRequestCancelled
+        - event: signerRequested(uint256,address,string,string)
+          handler: handleSignerRequested
+        - event: signerAdded(address,string,string)
+          handler: handleSignerAdded
+        - event: signerRequestSigned(address,bool)
+          handler: handleSignerRequestSigned
+        - event: signerRequestCancelled(uint256)
+          handler: handleSignerRequestCancelled
+      file: ./src/proof-of-fund.ts

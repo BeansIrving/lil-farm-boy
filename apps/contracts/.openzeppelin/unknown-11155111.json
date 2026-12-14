@@ -1,0 +1,5285 @@
+{
+  "manifestVersion": "3.2",
+  "admin": {
+    "address": "0xf5f7790daC0c6963ff6561adD668206a86389B23",
+    "txHash": "0x76324b6fc9c66044e412b719b60cc46fa9539eedc9e00455ad79f3a8bc20060a"
+  },
+  "proxies": [
+    {
+      "address": "0x4cd54763Bb5EE533309DE3f24a7201ace1635156",
+      "txHash": "0x5516c2362d77bc6bd09d265e285b8f24509d03290eea7d5f0f646f2dcd7262ec",
+      "kind": "transparent"
+    },
+    {
+      "address": "0x7480F87bddb4a2bA230317FEb2be2A7ea7133236",
+      "txHash": "0x729a945eb37d1361752760553a39a12352c511630d011a5d62b47abcf9226597",
+      "kind": "transparent"
+    },
+    {
+      "address": "0xFd282959E905eB52eeF8e6F79C544959bCeEaDbd",
+      "txHash": "0x4c42776b8328f9cc0da2cba67f6a7b5bac703b77052d7fb8242db892c9757a7d",
+      "kind": "transparent"
+    },
+    {
+      "address": "0xBeefc4106aD6b4A6fb1f9Ea4d6cda617f1FEfB5f",
+      "txHash": "0x39c010e2684ad9ee4c4e9f3c44c48d0618e1d3c06f70f1969cfede2a17316dff",
+      "kind": "transparent"
+    },
+    {
+      "address": "0x998392E7bc9e188722a97803896010995926E366",
+      "txHash": "0xc9d4965ae44ec6ed4525c5e998cf68fbefe48ba2ae22af077766e9317cbbcda2",
+      "kind": "transparent"
+    },
+    {
+      "address": "0x88cADf331d4D5930c8569Ee41F44d9809b92841A",
+      "txHash": "0x4a6a3819ea83344650e94a50d4922127e0bc8d709c427e1d6a5122e207c8eda5",
+      "kind": "transparent"
+    },
+    {
+      "address": "0x6A35a65d8bc506ad6Ba0a94C4c410A8Df1f8488b",
+      "txHash": "0x9a6d42c936502cca10f2436f4d51a233654cfeba99b02e98f749f0f22a81fa82",
+      "kind": "transparent"
+    },
+    {
+      "address": "0xB504F159994f0E620e3390ff2D7eacaB03cF8BE6",
+      "txHash": "0x463e9864150112c1b69db5819bd3f00532f49a5a97f64f8d3755def585309b96",
+      "kind": "transparent"
+    },
+    {
+      "address": "0xD053267142e904e5A9408aC30BB217286C6A62f5",
+      "txHash": "0xb6decaa1145fd228ce8e9e358dbc4d411386c59ba940886eea34dcd620059b5d",
+      "kind": "transparent"
+    },
+    {
+      "address": "0xc495b5ea9bdAF107EF02d71F38667494D12F0fd6",
+      "txHash": "0xedca246627ccb54c8ef815e58b32e2dace2f232969ee70738917c1935f6a01b8",
+      "kind": "transparent"
+    },
+    {
+      "address": "0x69Ff245ae6A495D206D9b644B577c6d522bbE874",
+      "txHash": "0x3edda236c0a9b15b48fca6d6280244bb4489aa8d51ebfe3e1ce2eb1cbbeb9b3e",
+      "kind": "transparent"
+    },
+    {
+      "address": "0xDCB0A83A3464daeb21A3c33AF25fb645d5AE49aC",
+      "txHash": "0xc0876967a800a7c3c274c5c87896ee16ffeba2db58483f5236672b2ee9ba7371",
+      "kind": "transparent"
+    },
+    {
+      "address": "0xBfb31aDE434B5D0148cdE52eAa736c78eaD091D8",
+      "txHash": "0x0c70fd4c27e9418332e7f9ef8ebe8aa635250d4b22db0fd8ffb10143800bf1d9",
+      "kind": "transparent"
+    },
+    {
+      "address": "0xb0a8E827039678Fa31d284c8461D31f44432B982",
+      "txHash": "0x0e96dc4c4dd0cd2d301f25f135d73f5efb05f6fe709b926f0efd4f29968e4645",
+      "kind": "transparent"
+    },
+    {
+      "address": "0x64355f201b2165c47D9eD886d1f4E5D681B1a367",
+      "txHash": "0xae254c77788cc49e86d8936b458395e720b71ff9ebb84717377f6a50d785b62e",
+      "kind": "transparent"
+    },
+    {
+      "address": "0x2F353D759BAE1103150A440BCf565E65E2c6e499",
+      "txHash": "0xa0b3497a7f81ba45bfea880367ebc0b63ca2eaaf49a28d0ce9ac3f9f093d40d3",
+      "kind": "transparent"
+    },
+    {
+      "address": "0xB4b44a34EE58b275ABBf6f16a57baDDB4d5Eb876",
+      "txHash": "0x05e21361f8ac98c1001d06bd26ac83ef7305f3baafcd7b8eed925234649d513e",
+      "kind": "transparent"
+    }
+  ],
+  "impls": {
+    "f3f4bd6ce7e941afe5f8e75c4b4e9ce50453906431fba4c3b782f31c006b3976": {
+      "address": "0xA0865D034cE9c8Bd5b8A6445F15CA1c7ae8e104A",
+      "txHash": "0xbc45108a72d5716e450640df1424323d38cfffb78aae1d563e27ce97ff67e6ba",
+      "layout": {
+        "solcVersion": "0.8.17",
+        "storage": [
+          {
+            "label": "_initialized",
+            "offset": 0,
+            "slot": "0",
+            "type": "t_uint8",
+            "contract": "Initializable",
+            "src": "@openzeppelin/contracts-upgradeable/proxy/utils/Initializable.sol:62",
+            "retypedFrom": "bool"
+          },
+          {
+            "label": "_initializing",
+            "offset": 1,
+            "slot": "0",
+            "type": "t_bool",
+            "contract": "Initializable",
+            "src": "@openzeppelin/contracts-upgradeable/proxy/utils/Initializable.sol:67"
+          },
+          {
+            "label": "__gap",
+            "offset": 0,
+            "slot": "1",
+            "type": "t_array(t_uint256)50_storage",
+            "contract": "ContextUpgradeable",
+            "src": "@openzeppelin/contracts-upgradeable/utils/ContextUpgradeable.sol:36"
+          },
+          {
+            "label": "_owner",
+            "offset": 0,
+            "slot": "51",
+            "type": "t_address",
+            "contract": "OwnableUpgradeable",
+            "src": "@openzeppelin/contracts-upgradeable/access/OwnableUpgradeable.sol:22"
+          },
+          {
+            "label": "__gap",
+            "offset": 0,
+            "slot": "52",
+            "type": "t_array(t_uint256)49_storage",
+            "contract": "OwnableUpgradeable",
+            "src": "@openzeppelin/contracts-upgradeable/access/OwnableUpgradeable.sol:94"
+          },
+          {
+            "label": "lilFarmBoy",
+            "offset": 0,
+            "slot": "101",
+            "type": "t_struct(Nft)3090_storage",
+            "contract": "LilFarmBoy",
+            "src": "contracts/main-collection/LilFarmBoy.sol:23"
+          },
+          {
+            "label": "currMintPhase",
+            "offset": 0,
+            "slot": "105",
+            "type": "t_enum(Phase)3066",
+            "contract": "LilFarmBoy",
+            "src": "contracts/main-collection/LilFarmBoy.sol:24"
+          },
+          {
+            "label": "mintPhaseData",
+            "offset": 0,
+            "slot": "106",
+            "type": "t_mapping(t_enum(Phase)3066,t_struct(Mint)3079_storage)",
+            "contract": "LilFarmBoy",
+            "src": "contracts/main-collection/LilFarmBoy.sol:26"
+          },
+          {
+            "label": "userData",
+            "offset": 0,
+            "slot": "107",
+            "type": "t_mapping(t_address,t_struct(User)3104_storage)",
+            "contract": "LilFarmBoy",
+            "src": "contracts/main-collection/LilFarmBoy.sol:27"
+          },
+          {
+            "label": "allowedTeamAddress",
+            "offset": 0,
+            "slot": "108",
+            "type": "t_mapping(t_address,t_bool)",
+            "contract": "LilFarmBoy",
+            "src": "contracts/main-collection/LilFarmBoy.sol:28"
+          }
+        ],
+        "types": {
+          "t_address": {
+            "label": "address",
+            "numberOfBytes": "20"
+          },
+          "t_array(t_uint256)49_storage": {
+            "label": "uint256[49]",
+            "numberOfBytes": "1568"
+          },
+          "t_array(t_uint256)50_storage": {
+            "label": "uint256[50]",
+            "numberOfBytes": "1600"
+          },
+          "t_bool": {
+            "label": "bool",
+            "numberOfBytes": "1"
+          },
+          "t_bytes32": {
+            "label": "bytes32",
+            "numberOfBytes": "32"
+          },
+          "t_enum(Phase)3066": {
+            "label": "enum ILilFarmBoy.Phase",
+            "members": [
+              "TEAM",
+              "FARMER",
+              "EARLY",
+              "WHITELIST",
+              "PUBLIC"
+            ],
+            "numberOfBytes": "1"
+          },
+          "t_mapping(t_address,t_bool)": {
+            "label": "mapping(address => bool)",
+            "numberOfBytes": "32"
+          },
+          "t_mapping(t_address,t_struct(User)3104_storage)": {
+            "label": "mapping(address => struct ILilFarmBoy.User)",
+            "numberOfBytes": "32"
+          },
+          "t_mapping(t_enum(Phase)3066,t_struct(Mint)3079_storage)": {
+            "label": "mapping(enum ILilFarmBoy.Phase => struct ILilFarmBoy.Mint)",
+            "numberOfBytes": "32"
+          },
+          "t_mapping(t_enum(Phase)3066,t_uint256)": {
+            "label": "mapping(enum ILilFarmBoy.Phase => uint256)",
+            "numberOfBytes": "32"
+          },
+          "t_string_storage": {
+            "label": "string",
+            "numberOfBytes": "32"
+          },
+          "t_struct(Mint)3079_storage": {
+            "label": "struct ILilFarmBoy.Mint",
+            "members": [
+              {
+                "label": "price",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "0"
+              },
+              {
+                "label": "maxSupply",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "1"
+              },
+              {
+                "label": "maxWallet",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "2"
+              },
+              {
+                "label": "totalMinted",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "3"
+              },
+              {
+                "label": "phaseEnd",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "4"
+              },
+              {
+                "label": "merkleRoot",
+                "type": "t_bytes32",
+                "offset": 0,
+                "slot": "5"
+              }
+            ],
+            "numberOfBytes": "192"
+          },
+          "t_struct(Nft)3090_storage": {
+            "label": "struct ILilFarmBoy.Nft",
+            "members": [
+              {
+                "label": "maxSupply",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "0"
+              },
+              {
+                "label": "burned",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "1"
+              },
+              {
+                "label": "treasury",
+                "type": "t_address",
+                "offset": 0,
+                "slot": "2"
+              },
+              {
+                "label": "sale",
+                "type": "t_bool",
+                "offset": 20,
+                "slot": "2"
+              },
+              {
+                "label": "baseUri",
+                "type": "t_string_storage",
+                "offset": 0,
+                "slot": "3"
+              }
+            ],
+            "numberOfBytes": "128"
+          },
+          "t_struct(User)3104_storage": {
+            "label": "struct ILilFarmBoy.User",
+            "members": [
+              {
+                "label": "mintCount",
+                "type": "t_mapping(t_enum(Phase)3066,t_uint256)",
+                "offset": 0,
+                "slot": "0"
+              },
+              {
+                "label": "farmerPhaseAllocation",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "1"
+              },
+              {
+                "label": "farmerPhaseMinted",
+                "type": "t_bool",
+                "offset": 0,
+                "slot": "2"
+              },
+              {
+                "label": "earlyPhaseMinted",
+                "type": "t_bool",
+                "offset": 1,
+                "slot": "2"
+              },
+              {
+                "label": "totalBurned",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "3"
+              }
+            ],
+            "numberOfBytes": "128"
+          },
+          "t_uint256": {
+            "label": "uint256",
+            "numberOfBytes": "32"
+          },
+          "t_uint8": {
+            "label": "uint8",
+            "numberOfBytes": "1"
+          }
+        }
+      }
+    },
+    "a9b030d49ccf4982eb20e15856c1c6b5c67d2981e73bc5ac85f4d7687f129eda": {
+      "address": "0xfe82eD4E0241EF12783941703D82e75189Ece9B6",
+      "txHash": "0x2d512bb406ea1a7a86089125e98d45dff48cd41be435834adc032bc8243c1526",
+      "layout": {
+        "solcVersion": "0.8.17",
+        "storage": [
+          {
+            "label": "_initialized",
+            "offset": 0,
+            "slot": "0",
+            "type": "t_uint8",
+            "contract": "Initializable",
+            "src": "@openzeppelin/contracts-upgradeable/proxy/utils/Initializable.sol:62",
+            "retypedFrom": "bool"
+          },
+          {
+            "label": "_initializing",
+            "offset": 1,
+            "slot": "0",
+            "type": "t_bool",
+            "contract": "Initializable",
+            "src": "@openzeppelin/contracts-upgradeable/proxy/utils/Initializable.sol:67"
+          },
+          {
+            "label": "__gap",
+            "offset": 0,
+            "slot": "1",
+            "type": "t_array(t_uint256)50_storage",
+            "contract": "ContextUpgradeable",
+            "src": "@openzeppelin/contracts-upgradeable/utils/ContextUpgradeable.sol:36"
+          },
+          {
+            "label": "_owner",
+            "offset": 0,
+            "slot": "51",
+            "type": "t_address",
+            "contract": "OwnableUpgradeable",
+            "src": "@openzeppelin/contracts-upgradeable/access/OwnableUpgradeable.sol:22"
+          },
+          {
+            "label": "__gap",
+            "offset": 0,
+            "slot": "52",
+            "type": "t_array(t_uint256)49_storage",
+            "contract": "OwnableUpgradeable",
+            "src": "@openzeppelin/contracts-upgradeable/access/OwnableUpgradeable.sol:94"
+          },
+          {
+            "label": "pof",
+            "offset": 0,
+            "slot": "101",
+            "type": "t_struct(System)1870_storage",
+            "contract": "ProofOfFunds",
+            "src": "contracts/proof-of-funds/ProofOfFunds.sol:10"
+          },
+          {
+            "label": "roleAddress",
+            "offset": 0,
+            "slot": "107",
+            "type": "t_mapping(t_enum(Roles)1847,t_address)",
+            "contract": "ProofOfFunds",
+            "src": "contracts/proof-of-funds/ProofOfFunds.sol:12"
+          },
+          {
+            "label": "tokenData",
+            "offset": 0,
+            "slot": "108",
+            "type": "t_mapping(t_string_memory_ptr,t_struct(Token)1855_storage)",
+            "contract": "ProofOfFunds",
+            "src": "contracts/proof-of-funds/ProofOfFunds.sol:13"
+          },
+          {
+            "label": "signerData",
+            "offset": 0,
+            "slot": "109",
+            "type": "t_mapping(t_address,t_struct(Signers)1879_storage)",
+            "contract": "ProofOfFunds",
+            "src": "contracts/proof-of-funds/ProofOfFunds.sol:14"
+          },
+          {
+            "label": "withdrawTransaction",
+            "offset": 0,
+            "slot": "110",
+            "type": "t_mapping(t_uint256,t_struct(WithdrawTransaction)1900_storage)",
+            "contract": "ProofOfFunds",
+            "src": "contracts/proof-of-funds/ProofOfFunds.sol:15"
+          },
+          {
+            "label": "signerTransaction",
+            "offset": 0,
+            "slot": "111",
+            "type": "t_mapping(t_uint256,t_struct(SignerTransaction)1920_storage)",
+            "contract": "ProofOfFunds",
+            "src": "contracts/proof-of-funds/ProofOfFunds.sol:16"
+          }
+        ],
+        "types": {
+          "t_address": {
+            "label": "address",
+            "numberOfBytes": "20"
+          },
+          "t_array(t_address)dyn_storage": {
+            "label": "address[]",
+            "numberOfBytes": "32"
+          },
+          "t_array(t_string_storage)dyn_storage": {
+            "label": "string[]",
+            "numberOfBytes": "32"
+          },
+          "t_array(t_uint256)49_storage": {
+            "label": "uint256[49]",
+            "numberOfBytes": "1568"
+          },
+          "t_array(t_uint256)50_storage": {
+            "label": "uint256[50]",
+            "numberOfBytes": "1600"
+          },
+          "t_bool": {
+            "label": "bool",
+            "numberOfBytes": "1"
+          },
+          "t_enum(Roles)1847": {
+            "label": "enum IProofOfFunds.Roles",
+            "members": [
+              "TEAM",
+              "PRODUCT",
+              "COMMUNITY",
+              "OPERATIONS"
+            ],
+            "numberOfBytes": "1"
+          },
+          "t_mapping(t_address,t_bool)": {
+            "label": "mapping(address => bool)",
+            "numberOfBytes": "32"
+          },
+          "t_mapping(t_address,t_struct(Signers)1879_storage)": {
+            "label": "mapping(address => struct IProofOfFunds.Signers)",
+            "numberOfBytes": "32"
+          },
+          "t_mapping(t_bool,t_array(t_address)dyn_storage)": {
+            "label": "mapping(bool => address[])",
+            "numberOfBytes": "32"
+          },
+          "t_mapping(t_enum(Roles)1847,t_address)": {
+            "label": "mapping(enum IProofOfFunds.Roles => address)",
+            "numberOfBytes": "32"
+          },
+          "t_mapping(t_string_memory_ptr,t_struct(Token)1855_storage)": {
+            "label": "mapping(string => struct IProofOfFunds.Token)",
+            "numberOfBytes": "32"
+          },
+          "t_mapping(t_uint256,t_struct(SignerTransaction)1920_storage)": {
+            "label": "mapping(uint256 => struct IProofOfFunds.SignerTransaction)",
+            "numberOfBytes": "32"
+          },
+          "t_mapping(t_uint256,t_struct(WithdrawTransaction)1900_storage)": {
+            "label": "mapping(uint256 => struct IProofOfFunds.WithdrawTransaction)",
+            "numberOfBytes": "32"
+          },
+          "t_string_memory_ptr": {
+            "label": "string",
+            "numberOfBytes": "32"
+          },
+          "t_string_storage": {
+            "label": "string",
+            "numberOfBytes": "32"
+          },
+          "t_struct(SignerTransaction)1920_storage": {
+            "label": "struct IProofOfFunds.SignerTransaction",
+            "members": [
+              {
+                "label": "signList",
+                "type": "t_mapping(t_bool,t_array(t_address)dyn_storage)",
+                "offset": 0,
+                "slot": "0"
+              },
+              {
+                "label": "hasSigned",
+                "type": "t_mapping(t_address,t_bool)",
+                "offset": 0,
+                "slot": "1"
+              },
+              {
+                "label": "signerAddress",
+                "type": "t_address",
+                "offset": 0,
+                "slot": "2"
+              },
+              {
+                "label": "name",
+                "type": "t_string_storage",
+                "offset": 0,
+                "slot": "3"
+              },
+              {
+                "label": "kyc",
+                "type": "t_string_storage",
+                "offset": 0,
+                "slot": "4"
+              },
+              {
+                "label": "timeCreated",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "5"
+              },
+              {
+                "label": "active",
+                "type": "t_bool",
+                "offset": 0,
+                "slot": "6"
+              }
+            ],
+            "numberOfBytes": "224"
+          },
+          "t_struct(Signers)1879_storage": {
+            "label": "struct IProofOfFunds.Signers",
+            "members": [
+              {
+                "label": "walletAddress",
+                "type": "t_address",
+                "offset": 0,
+                "slot": "0"
+              },
+              {
+                "label": "allowed",
+                "type": "t_bool",
+                "offset": 20,
+                "slot": "0"
+              },
+              {
+                "label": "name",
+                "type": "t_string_storage",
+                "offset": 0,
+                "slot": "1"
+              },
+              {
+                "label": "kyc",
+                "type": "t_string_storage",
+                "offset": 0,
+                "slot": "2"
+              }
+            ],
+            "numberOfBytes": "96"
+          },
+          "t_struct(System)1870_storage": {
+            "label": "struct IProofOfFunds.System",
+            "members": [
+              {
+                "label": "noOfSigners",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "0"
+              },
+              {
+                "label": "twTransaction",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "1"
+              },
+              {
+                "label": "tsTransaction",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "2"
+              },
+              {
+                "label": "timeToSign",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "3"
+              },
+              {
+                "label": "registeredSigners",
+                "type": "t_array(t_address)dyn_storage",
+                "offset": 0,
+                "slot": "4"
+              },
+              {
+                "label": "registeredToken",
+                "type": "t_array(t_string_storage)dyn_storage",
+                "offset": 0,
+                "slot": "5"
+              }
+            ],
+            "numberOfBytes": "192"
+          },
+          "t_struct(Token)1855_storage": {
+            "label": "struct IProofOfFunds.Token",
+            "members": [
+              {
+                "label": "contractAddress",
+                "type": "t_address",
+                "offset": 0,
+                "slot": "0"
+              },
+              {
+                "label": "balance",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "1"
+              }
+            ],
+            "numberOfBytes": "64"
+          },
+          "t_struct(WithdrawTransaction)1900_storage": {
+            "label": "struct IProofOfFunds.WithdrawTransaction",
+            "members": [
+              {
+                "label": "signList",
+                "type": "t_mapping(t_bool,t_array(t_address)dyn_storage)",
+                "offset": 0,
+                "slot": "0"
+              },
+              {
+                "label": "hasSigned",
+                "type": "t_mapping(t_address,t_bool)",
+                "offset": 0,
+                "slot": "1"
+              },
+              {
+                "label": "amount",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "2"
+              },
+              {
+                "label": "timeCreated",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "3"
+              },
+              {
+                "label": "token",
+                "type": "t_string_storage",
+                "offset": 0,
+                "slot": "4"
+              },
+              {
+                "label": "receiver",
+                "type": "t_enum(Roles)1847",
+                "offset": 0,
+                "slot": "5"
+              },
+              {
+                "label": "active",
+                "type": "t_bool",
+                "offset": 1,
+                "slot": "5"
+              }
+            ],
+            "numberOfBytes": "192"
+          },
+          "t_uint256": {
+            "label": "uint256",
+            "numberOfBytes": "32"
+          },
+          "t_uint8": {
+            "label": "uint8",
+            "numberOfBytes": "1"
+          }
+        }
+      }
+    },
+    "8a4f4c0835c17f55b221128b16650a067f8043d59c004e242f5ad5b259f582fe": {
+      "address": "0xB55c1c14f235Ca5D6E51A8D7FeAcA43cDFBbA8f9",
+      "txHash": "0x239238e94c5116a33247090666703f71cebbb757e54c5479f04625fee1ab711b",
+      "layout": {
+        "solcVersion": "0.8.17",
+        "storage": [
+          {
+            "label": "_initialized",
+            "offset": 0,
+            "slot": "0",
+            "type": "t_uint8",
+            "contract": "Initializable",
+            "src": "@openzeppelin/contracts-upgradeable/proxy/utils/Initializable.sol:62",
+            "retypedFrom": "bool"
+          },
+          {
+            "label": "_initializing",
+            "offset": 1,
+            "slot": "0",
+            "type": "t_bool",
+            "contract": "Initializable",
+            "src": "@openzeppelin/contracts-upgradeable/proxy/utils/Initializable.sol:67"
+          },
+          {
+            "label": "__gap",
+            "offset": 0,
+            "slot": "1",
+            "type": "t_array(t_uint256)50_storage",
+            "contract": "ContextUpgradeable",
+            "src": "@openzeppelin/contracts-upgradeable/utils/ContextUpgradeable.sol:36"
+          },
+          {
+            "label": "_owner",
+            "offset": 0,
+            "slot": "51",
+            "type": "t_address",
+            "contract": "OwnableUpgradeable",
+            "src": "@openzeppelin/contracts-upgradeable/access/OwnableUpgradeable.sol:22"
+          },
+          {
+            "label": "__gap",
+            "offset": 0,
+            "slot": "52",
+            "type": "t_array(t_uint256)49_storage",
+            "contract": "OwnableUpgradeable",
+            "src": "@openzeppelin/contracts-upgradeable/access/OwnableUpgradeable.sol:94"
+          },
+          {
+            "label": "lilFarmBoy",
+            "offset": 0,
+            "slot": "101",
+            "type": "t_struct(Nft)3094_storage",
+            "contract": "LilFarmBoy",
+            "src": "contracts/main-collection/LilFarmBoy.sol:23"
+          },
+          {
+            "label": "currMintPhase",
+            "offset": 0,
+            "slot": "105",
+            "type": "t_enum(Phase)3070",
+            "contract": "LilFarmBoy",
+            "src": "contracts/main-collection/LilFarmBoy.sol:24"
+          },
+          {
+            "label": "mintPhaseData",
+            "offset": 0,
+            "slot": "106",
+            "type": "t_mapping(t_enum(Phase)3070,t_struct(Mint)3083_storage)",
+            "contract": "LilFarmBoy",
+            "src": "contracts/main-collection/LilFarmBoy.sol:26"
+          },
+          {
+            "label": "userData",
+            "offset": 0,
+            "slot": "107",
+            "type": "t_mapping(t_address,t_struct(User)3108_storage)",
+            "contract": "LilFarmBoy",
+            "src": "contracts/main-collection/LilFarmBoy.sol:27"
+          },
+          {
+            "label": "allowedTeamAddress",
+            "offset": 0,
+            "slot": "108",
+            "type": "t_mapping(t_address,t_bool)",
+            "contract": "LilFarmBoy",
+            "src": "contracts/main-collection/LilFarmBoy.sol:28"
+          }
+        ],
+        "types": {
+          "t_address": {
+            "label": "address",
+            "numberOfBytes": "20"
+          },
+          "t_array(t_uint256)49_storage": {
+            "label": "uint256[49]",
+            "numberOfBytes": "1568"
+          },
+          "t_array(t_uint256)50_storage": {
+            "label": "uint256[50]",
+            "numberOfBytes": "1600"
+          },
+          "t_bool": {
+            "label": "bool",
+            "numberOfBytes": "1"
+          },
+          "t_bytes32": {
+            "label": "bytes32",
+            "numberOfBytes": "32"
+          },
+          "t_enum(Phase)3070": {
+            "label": "enum ILilFarmBoy.Phase",
+            "members": [
+              "TEAM",
+              "FARMER",
+              "EARLY",
+              "WHITELIST",
+              "PUBLIC"
+            ],
+            "numberOfBytes": "1"
+          },
+          "t_mapping(t_address,t_bool)": {
+            "label": "mapping(address => bool)",
+            "numberOfBytes": "32"
+          },
+          "t_mapping(t_address,t_struct(User)3108_storage)": {
+            "label": "mapping(address => struct ILilFarmBoy.User)",
+            "numberOfBytes": "32"
+          },
+          "t_mapping(t_enum(Phase)3070,t_struct(Mint)3083_storage)": {
+            "label": "mapping(enum ILilFarmBoy.Phase => struct ILilFarmBoy.Mint)",
+            "numberOfBytes": "32"
+          },
+          "t_mapping(t_enum(Phase)3070,t_uint256)": {
+            "label": "mapping(enum ILilFarmBoy.Phase => uint256)",
+            "numberOfBytes": "32"
+          },
+          "t_string_storage": {
+            "label": "string",
+            "numberOfBytes": "32"
+          },
+          "t_struct(Mint)3083_storage": {
+            "label": "struct ILilFarmBoy.Mint",
+            "members": [
+              {
+                "label": "price",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "0"
+              },
+              {
+                "label": "maxSupply",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "1"
+              },
+              {
+                "label": "maxWallet",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "2"
+              },
+              {
+                "label": "totalMinted",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "3"
+              },
+              {
+                "label": "phaseEnd",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "4"
+              },
+              {
+                "label": "merkleRoot",
+                "type": "t_bytes32",
+                "offset": 0,
+                "slot": "5"
+              }
+            ],
+            "numberOfBytes": "192"
+          },
+          "t_struct(Nft)3094_storage": {
+            "label": "struct ILilFarmBoy.Nft",
+            "members": [
+              {
+                "label": "maxSupply",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "0"
+              },
+              {
+                "label": "burned",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "1"
+              },
+              {
+                "label": "treasury",
+                "type": "t_address",
+                "offset": 0,
+                "slot": "2"
+              },
+              {
+                "label": "sale",
+                "type": "t_bool",
+                "offset": 20,
+                "slot": "2"
+              },
+              {
+                "label": "baseUri",
+                "type": "t_string_storage",
+                "offset": 0,
+                "slot": "3"
+              }
+            ],
+            "numberOfBytes": "128"
+          },
+          "t_struct(User)3108_storage": {
+            "label": "struct ILilFarmBoy.User",
+            "members": [
+              {
+                "label": "mintCount",
+                "type": "t_mapping(t_enum(Phase)3070,t_uint256)",
+                "offset": 0,
+                "slot": "0"
+              },
+              {
+                "label": "farmerPhaseAllocation",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "1"
+              },
+              {
+                "label": "farmerPhaseMinted",
+                "type": "t_bool",
+                "offset": 0,
+                "slot": "2"
+              },
+              {
+                "label": "earlyPhaseMinted",
+                "type": "t_bool",
+                "offset": 1,
+                "slot": "2"
+              },
+              {
+                "label": "totalBurned",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "3"
+              }
+            ],
+            "numberOfBytes": "128"
+          },
+          "t_uint256": {
+            "label": "uint256",
+            "numberOfBytes": "32"
+          },
+          "t_uint8": {
+            "label": "uint8",
+            "numberOfBytes": "1"
+          }
+        }
+      }
+    },
+    "efb065a28bbd7850c92f747a499e9a86ecdbd31efcfcf1ad53967cc2e978009d": {
+      "address": "0xB6CE631917e2094bc21ac47880e4b568f89C2D49",
+      "txHash": "0x9ffb55dba4bb10c892105c1d1f9df9f77bcd7c7acbc2bc04562ffc0ce2bb5961",
+      "layout": {
+        "solcVersion": "0.8.17",
+        "storage": [
+          {
+            "label": "_initialized",
+            "offset": 0,
+            "slot": "0",
+            "type": "t_uint8",
+            "contract": "Initializable",
+            "src": "@openzeppelin/contracts-upgradeable/proxy/utils/Initializable.sol:62",
+            "retypedFrom": "bool"
+          },
+          {
+            "label": "_initializing",
+            "offset": 1,
+            "slot": "0",
+            "type": "t_bool",
+            "contract": "Initializable",
+            "src": "@openzeppelin/contracts-upgradeable/proxy/utils/Initializable.sol:67"
+          },
+          {
+            "label": "__gap",
+            "offset": 0,
+            "slot": "1",
+            "type": "t_array(t_uint256)50_storage",
+            "contract": "ContextUpgradeable",
+            "src": "@openzeppelin/contracts-upgradeable/utils/ContextUpgradeable.sol:36"
+          },
+          {
+            "label": "_owner",
+            "offset": 0,
+            "slot": "51",
+            "type": "t_address",
+            "contract": "OwnableUpgradeable",
+            "src": "@openzeppelin/contracts-upgradeable/access/OwnableUpgradeable.sol:22"
+          },
+          {
+            "label": "__gap",
+            "offset": 0,
+            "slot": "52",
+            "type": "t_array(t_uint256)49_storage",
+            "contract": "OwnableUpgradeable",
+            "src": "@openzeppelin/contracts-upgradeable/access/OwnableUpgradeable.sol:94"
+          },
+          {
+            "label": "lilFarmBoy",
+            "offset": 0,
+            "slot": "101",
+            "type": "t_struct(Nft)3102_storage",
+            "contract": "LilFarmBoy",
+            "src": "contracts/main-collection/LilFarmBoy.sol:23"
+          },
+          {
+            "label": "currMintPhase",
+            "offset": 0,
+            "slot": "105",
+            "type": "t_enum(Phase)3078",
+            "contract": "LilFarmBoy",
+            "src": "contracts/main-collection/LilFarmBoy.sol:24"
+          },
+          {
+            "label": "mintPhaseData",
+            "offset": 0,
+            "slot": "106",
+            "type": "t_mapping(t_enum(Phase)3078,t_struct(Mint)3091_storage)",
+            "contract": "LilFarmBoy",
+            "src": "contracts/main-collection/LilFarmBoy.sol:26"
+          },
+          {
+            "label": "userData",
+            "offset": 0,
+            "slot": "107",
+            "type": "t_mapping(t_address,t_struct(User)3116_storage)",
+            "contract": "LilFarmBoy",
+            "src": "contracts/main-collection/LilFarmBoy.sol:27"
+          },
+          {
+            "label": "allowedTeamAddress",
+            "offset": 0,
+            "slot": "108",
+            "type": "t_mapping(t_address,t_bool)",
+            "contract": "LilFarmBoy",
+            "src": "contracts/main-collection/LilFarmBoy.sol:28"
+          }
+        ],
+        "types": {
+          "t_address": {
+            "label": "address",
+            "numberOfBytes": "20"
+          },
+          "t_array(t_uint256)49_storage": {
+            "label": "uint256[49]",
+            "numberOfBytes": "1568"
+          },
+          "t_array(t_uint256)50_storage": {
+            "label": "uint256[50]",
+            "numberOfBytes": "1600"
+          },
+          "t_bool": {
+            "label": "bool",
+            "numberOfBytes": "1"
+          },
+          "t_bytes32": {
+            "label": "bytes32",
+            "numberOfBytes": "32"
+          },
+          "t_enum(Phase)3078": {
+            "label": "enum ILilFarmBoy.Phase",
+            "members": [
+              "TEAM",
+              "FARMER",
+              "EARLY",
+              "WHITELIST",
+              "PUBLIC"
+            ],
+            "numberOfBytes": "1"
+          },
+          "t_mapping(t_address,t_bool)": {
+            "label": "mapping(address => bool)",
+            "numberOfBytes": "32"
+          },
+          "t_mapping(t_address,t_struct(User)3116_storage)": {
+            "label": "mapping(address => struct ILilFarmBoy.User)",
+            "numberOfBytes": "32"
+          },
+          "t_mapping(t_enum(Phase)3078,t_struct(Mint)3091_storage)": {
+            "label": "mapping(enum ILilFarmBoy.Phase => struct ILilFarmBoy.Mint)",
+            "numberOfBytes": "32"
+          },
+          "t_mapping(t_enum(Phase)3078,t_uint256)": {
+            "label": "mapping(enum ILilFarmBoy.Phase => uint256)",
+            "numberOfBytes": "32"
+          },
+          "t_string_storage": {
+            "label": "string",
+            "numberOfBytes": "32"
+          },
+          "t_struct(Mint)3091_storage": {
+            "label": "struct ILilFarmBoy.Mint",
+            "members": [
+              {
+                "label": "price",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "0"
+              },
+              {
+                "label": "maxSupply",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "1"
+              },
+              {
+                "label": "maxWallet",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "2"
+              },
+              {
+                "label": "totalMinted",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "3"
+              },
+              {
+                "label": "phaseEnd",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "4"
+              },
+              {
+                "label": "merkleRoot",
+                "type": "t_bytes32",
+                "offset": 0,
+                "slot": "5"
+              }
+            ],
+            "numberOfBytes": "192"
+          },
+          "t_struct(Nft)3102_storage": {
+            "label": "struct ILilFarmBoy.Nft",
+            "members": [
+              {
+                "label": "maxSupply",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "0"
+              },
+              {
+                "label": "burned",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "1"
+              },
+              {
+                "label": "treasury",
+                "type": "t_address",
+                "offset": 0,
+                "slot": "2"
+              },
+              {
+                "label": "sale",
+                "type": "t_bool",
+                "offset": 20,
+                "slot": "2"
+              },
+              {
+                "label": "baseUri",
+                "type": "t_string_storage",
+                "offset": 0,
+                "slot": "3"
+              }
+            ],
+            "numberOfBytes": "128"
+          },
+          "t_struct(User)3116_storage": {
+            "label": "struct ILilFarmBoy.User",
+            "members": [
+              {
+                "label": "mintCount",
+                "type": "t_mapping(t_enum(Phase)3078,t_uint256)",
+                "offset": 0,
+                "slot": "0"
+              },
+              {
+                "label": "farmerPhaseAllocation",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "1"
+              },
+              {
+                "label": "farmerPhaseMinted",
+                "type": "t_bool",
+                "offset": 0,
+                "slot": "2"
+              },
+              {
+                "label": "earlyPhaseMinted",
+                "type": "t_bool",
+                "offset": 1,
+                "slot": "2"
+              },
+              {
+                "label": "totalBurned",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "3"
+              }
+            ],
+            "numberOfBytes": "128"
+          },
+          "t_uint256": {
+            "label": "uint256",
+            "numberOfBytes": "32"
+          },
+          "t_uint8": {
+            "label": "uint8",
+            "numberOfBytes": "1"
+          }
+        }
+      }
+    },
+    "10f626ce2fcb14e036b1ae0b532fa1402ef2d41b854fe09ac1cadb153bf42288": {
+      "address": "0x788B4288F5f99f8cE0c8b9FFED1BD0582690E237",
+      "txHash": "0xe2785aeae95f0bdab1bc1c9865458afd466f2ff22be26f57be130c4999da49eb",
+      "layout": {
+        "solcVersion": "0.8.17",
+        "storage": [
+          {
+            "label": "_initialized",
+            "offset": 0,
+            "slot": "0",
+            "type": "t_uint8",
+            "contract": "Initializable",
+            "src": "@openzeppelin/contracts-upgradeable/proxy/utils/Initializable.sol:62",
+            "retypedFrom": "bool"
+          },
+          {
+            "label": "_initializing",
+            "offset": 1,
+            "slot": "0",
+            "type": "t_bool",
+            "contract": "Initializable",
+            "src": "@openzeppelin/contracts-upgradeable/proxy/utils/Initializable.sol:67"
+          },
+          {
+            "label": "__gap",
+            "offset": 0,
+            "slot": "1",
+            "type": "t_array(t_uint256)50_storage",
+            "contract": "ContextUpgradeable",
+            "src": "@openzeppelin/contracts-upgradeable/utils/ContextUpgradeable.sol:36"
+          },
+          {
+            "label": "_owner",
+            "offset": 0,
+            "slot": "51",
+            "type": "t_address",
+            "contract": "OwnableUpgradeable",
+            "src": "@openzeppelin/contracts-upgradeable/access/OwnableUpgradeable.sol:22"
+          },
+          {
+            "label": "__gap",
+            "offset": 0,
+            "slot": "52",
+            "type": "t_array(t_uint256)49_storage",
+            "contract": "OwnableUpgradeable",
+            "src": "@openzeppelin/contracts-upgradeable/access/OwnableUpgradeable.sol:94"
+          },
+          {
+            "label": "pof",
+            "offset": 0,
+            "slot": "101",
+            "type": "t_struct(System)1883_storage",
+            "contract": "ProofOfFunds",
+            "src": "contracts/proof-of-funds/ProofOfFunds.sol:10"
+          },
+          {
+            "label": "roleAddress",
+            "offset": 0,
+            "slot": "107",
+            "type": "t_mapping(t_enum(Roles)1860,t_address)",
+            "contract": "ProofOfFunds",
+            "src": "contracts/proof-of-funds/ProofOfFunds.sol:12"
+          },
+          {
+            "label": "tokenData",
+            "offset": 0,
+            "slot": "108",
+            "type": "t_mapping(t_string_memory_ptr,t_struct(Token)1868_storage)",
+            "contract": "ProofOfFunds",
+            "src": "contracts/proof-of-funds/ProofOfFunds.sol:13"
+          },
+          {
+            "label": "signerData",
+            "offset": 0,
+            "slot": "109",
+            "type": "t_mapping(t_address,t_struct(Signers)1892_storage)",
+            "contract": "ProofOfFunds",
+            "src": "contracts/proof-of-funds/ProofOfFunds.sol:14"
+          },
+          {
+            "label": "withdrawTransaction",
+            "offset": 0,
+            "slot": "110",
+            "type": "t_mapping(t_uint256,t_struct(WithdrawTransaction)1913_storage)",
+            "contract": "ProofOfFunds",
+            "src": "contracts/proof-of-funds/ProofOfFunds.sol:15"
+          },
+          {
+            "label": "signerTransaction",
+            "offset": 0,
+            "slot": "111",
+            "type": "t_mapping(t_uint256,t_struct(SignerTransaction)1933_storage)",
+            "contract": "ProofOfFunds",
+            "src": "contracts/proof-of-funds/ProofOfFunds.sol:16"
+          }
+        ],
+        "types": {
+          "t_address": {
+            "label": "address",
+            "numberOfBytes": "20"
+          },
+          "t_array(t_address)dyn_storage": {
+            "label": "address[]",
+            "numberOfBytes": "32"
+          },
+          "t_array(t_string_storage)dyn_storage": {
+            "label": "string[]",
+            "numberOfBytes": "32"
+          },
+          "t_array(t_uint256)49_storage": {
+            "label": "uint256[49]",
+            "numberOfBytes": "1568"
+          },
+          "t_array(t_uint256)50_storage": {
+            "label": "uint256[50]",
+            "numberOfBytes": "1600"
+          },
+          "t_bool": {
+            "label": "bool",
+            "numberOfBytes": "1"
+          },
+          "t_enum(Roles)1860": {
+            "label": "enum IProofOfFunds.Roles",
+            "members": [
+              "TEAM",
+              "PRODUCT",
+              "COMMUNITY",
+              "OPERATIONS"
+            ],
+            "numberOfBytes": "1"
+          },
+          "t_mapping(t_address,t_bool)": {
+            "label": "mapping(address => bool)",
+            "numberOfBytes": "32"
+          },
+          "t_mapping(t_address,t_struct(Signers)1892_storage)": {
+            "label": "mapping(address => struct IProofOfFunds.Signers)",
+            "numberOfBytes": "32"
+          },
+          "t_mapping(t_bool,t_array(t_address)dyn_storage)": {
+            "label": "mapping(bool => address[])",
+            "numberOfBytes": "32"
+          },
+          "t_mapping(t_enum(Roles)1860,t_address)": {
+            "label": "mapping(enum IProofOfFunds.Roles => address)",
+            "numberOfBytes": "32"
+          },
+          "t_mapping(t_string_memory_ptr,t_struct(Token)1868_storage)": {
+            "label": "mapping(string => struct IProofOfFunds.Token)",
+            "numberOfBytes": "32"
+          },
+          "t_mapping(t_uint256,t_struct(SignerTransaction)1933_storage)": {
+            "label": "mapping(uint256 => struct IProofOfFunds.SignerTransaction)",
+            "numberOfBytes": "32"
+          },
+          "t_mapping(t_uint256,t_struct(WithdrawTransaction)1913_storage)": {
+            "label": "mapping(uint256 => struct IProofOfFunds.WithdrawTransaction)",
+            "numberOfBytes": "32"
+          },
+          "t_string_memory_ptr": {
+            "label": "string",
+            "numberOfBytes": "32"
+          },
+          "t_string_storage": {
+            "label": "string",
+            "numberOfBytes": "32"
+          },
+          "t_struct(SignerTransaction)1933_storage": {
+            "label": "struct IProofOfFunds.SignerTransaction",
+            "members": [
+              {
+                "label": "signList",
+                "type": "t_mapping(t_bool,t_array(t_address)dyn_storage)",
+                "offset": 0,
+                "slot": "0"
+              },
+              {
+                "label": "hasSigned",
+                "type": "t_mapping(t_address,t_bool)",
+                "offset": 0,
+                "slot": "1"
+              },
+              {
+                "label": "signerAddress",
+                "type": "t_address",
+                "offset": 0,
+                "slot": "2"
+              },
+              {
+                "label": "name",
+                "type": "t_string_storage",
+                "offset": 0,
+                "slot": "3"
+              },
+              {
+                "label": "kyc",
+                "type": "t_string_storage",
+                "offset": 0,
+                "slot": "4"
+              },
+              {
+                "label": "timeCreated",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "5"
+              },
+              {
+                "label": "active",
+                "type": "t_bool",
+                "offset": 0,
+                "slot": "6"
+              }
+            ],
+            "numberOfBytes": "224"
+          },
+          "t_struct(Signers)1892_storage": {
+            "label": "struct IProofOfFunds.Signers",
+            "members": [
+              {
+                "label": "walletAddress",
+                "type": "t_address",
+                "offset": 0,
+                "slot": "0"
+              },
+              {
+                "label": "allowed",
+                "type": "t_bool",
+                "offset": 20,
+                "slot": "0"
+              },
+              {
+                "label": "name",
+                "type": "t_string_storage",
+                "offset": 0,
+                "slot": "1"
+              },
+              {
+                "label": "kyc",
+                "type": "t_string_storage",
+                "offset": 0,
+                "slot": "2"
+              }
+            ],
+            "numberOfBytes": "96"
+          },
+          "t_struct(System)1883_storage": {
+            "label": "struct IProofOfFunds.System",
+            "members": [
+              {
+                "label": "noOfSigners",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "0"
+              },
+              {
+                "label": "twTransaction",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "1"
+              },
+              {
+                "label": "tsTransaction",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "2"
+              },
+              {
+                "label": "timeToSign",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "3"
+              },
+              {
+                "label": "registeredSigners",
+                "type": "t_array(t_address)dyn_storage",
+                "offset": 0,
+                "slot": "4"
+              },
+              {
+                "label": "registeredToken",
+                "type": "t_array(t_string_storage)dyn_storage",
+                "offset": 0,
+                "slot": "5"
+              }
+            ],
+            "numberOfBytes": "192"
+          },
+          "t_struct(Token)1868_storage": {
+            "label": "struct IProofOfFunds.Token",
+            "members": [
+              {
+                "label": "contractAddress",
+                "type": "t_address",
+                "offset": 0,
+                "slot": "0"
+              },
+              {
+                "label": "balance",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "1"
+              }
+            ],
+            "numberOfBytes": "64"
+          },
+          "t_struct(WithdrawTransaction)1913_storage": {
+            "label": "struct IProofOfFunds.WithdrawTransaction",
+            "members": [
+              {
+                "label": "signList",
+                "type": "t_mapping(t_bool,t_array(t_address)dyn_storage)",
+                "offset": 0,
+                "slot": "0"
+              },
+              {
+                "label": "hasSigned",
+                "type": "t_mapping(t_address,t_bool)",
+                "offset": 0,
+                "slot": "1"
+              },
+              {
+                "label": "amount",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "2"
+              },
+              {
+                "label": "timeCreated",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "3"
+              },
+              {
+                "label": "token",
+                "type": "t_string_storage",
+                "offset": 0,
+                "slot": "4"
+              },
+              {
+                "label": "receiver",
+                "type": "t_enum(Roles)1860",
+                "offset": 0,
+                "slot": "5"
+              },
+              {
+                "label": "active",
+                "type": "t_bool",
+                "offset": 1,
+                "slot": "5"
+              }
+            ],
+            "numberOfBytes": "192"
+          },
+          "t_uint256": {
+            "label": "uint256",
+            "numberOfBytes": "32"
+          },
+          "t_uint8": {
+            "label": "uint8",
+            "numberOfBytes": "1"
+          }
+        }
+      }
+    },
+    "22e0e8499ea6c94bdb7154fa0783f5ec66f8038b15d80e8afc28492190cc6e87": {
+      "address": "0xBfE9c6c5278A31534f6112c4D7fDDd4f51f41B4D",
+      "txHash": "0x0b2c256b7efa183007e51262be7c5e7def9b969e803f68c284b2e623db1ba3c0",
+      "layout": {
+        "solcVersion": "0.8.17",
+        "storage": [
+          {
+            "label": "_initialized",
+            "offset": 0,
+            "slot": "0",
+            "type": "t_uint8",
+            "contract": "Initializable",
+            "src": "@openzeppelin/contracts-upgradeable/proxy/utils/Initializable.sol:62",
+            "retypedFrom": "bool"
+          },
+          {
+            "label": "_initializing",
+            "offset": 1,
+            "slot": "0",
+            "type": "t_bool",
+            "contract": "Initializable",
+            "src": "@openzeppelin/contracts-upgradeable/proxy/utils/Initializable.sol:67"
+          },
+          {
+            "label": "__gap",
+            "offset": 0,
+            "slot": "1",
+            "type": "t_array(t_uint256)50_storage",
+            "contract": "ContextUpgradeable",
+            "src": "@openzeppelin/contracts-upgradeable/utils/ContextUpgradeable.sol:36"
+          },
+          {
+            "label": "_owner",
+            "offset": 0,
+            "slot": "51",
+            "type": "t_address",
+            "contract": "OwnableUpgradeable",
+            "src": "@openzeppelin/contracts-upgradeable/access/OwnableUpgradeable.sol:22"
+          },
+          {
+            "label": "__gap",
+            "offset": 0,
+            "slot": "52",
+            "type": "t_array(t_uint256)49_storage",
+            "contract": "OwnableUpgradeable",
+            "src": "@openzeppelin/contracts-upgradeable/access/OwnableUpgradeable.sol:94"
+          },
+          {
+            "label": "lilFarmBoy",
+            "offset": 0,
+            "slot": "101",
+            "type": "t_struct(Nft)3240_storage",
+            "contract": "LilFarmBoy",
+            "src": "contracts/main-collection/LilFarmBoy.sol:23"
+          },
+          {
+            "label": "currMintPhase",
+            "offset": 0,
+            "slot": "105",
+            "type": "t_enum(Phase)3216",
+            "contract": "LilFarmBoy",
+            "src": "contracts/main-collection/LilFarmBoy.sol:24"
+          },
+          {
+            "label": "mintPhaseData",
+            "offset": 0,
+            "slot": "106",
+            "type": "t_mapping(t_enum(Phase)3216,t_struct(Mint)3229_storage)",
+            "contract": "LilFarmBoy",
+            "src": "contracts/main-collection/LilFarmBoy.sol:26"
+          },
+          {
+            "label": "userData",
+            "offset": 0,
+            "slot": "107",
+            "type": "t_mapping(t_address,t_struct(User)3254_storage)",
+            "contract": "LilFarmBoy",
+            "src": "contracts/main-collection/LilFarmBoy.sol:27"
+          },
+          {
+            "label": "allowedTeamAddress",
+            "offset": 0,
+            "slot": "108",
+            "type": "t_mapping(t_address,t_bool)",
+            "contract": "LilFarmBoy",
+            "src": "contracts/main-collection/LilFarmBoy.sol:28"
+          }
+        ],
+        "types": {
+          "t_address": {
+            "label": "address",
+            "numberOfBytes": "20"
+          },
+          "t_array(t_uint256)49_storage": {
+            "label": "uint256[49]",
+            "numberOfBytes": "1568"
+          },
+          "t_array(t_uint256)50_storage": {
+            "label": "uint256[50]",
+            "numberOfBytes": "1600"
+          },
+          "t_bool": {
+            "label": "bool",
+            "numberOfBytes": "1"
+          },
+          "t_bytes32": {
+            "label": "bytes32",
+            "numberOfBytes": "32"
+          },
+          "t_enum(Phase)3216": {
+            "label": "enum ILilFarmBoy.Phase",
+            "members": [
+              "TEAM",
+              "FARMER",
+              "EARLY",
+              "WHITELIST",
+              "PUBLIC"
+            ],
+            "numberOfBytes": "1"
+          },
+          "t_mapping(t_address,t_bool)": {
+            "label": "mapping(address => bool)",
+            "numberOfBytes": "32"
+          },
+          "t_mapping(t_address,t_struct(User)3254_storage)": {
+            "label": "mapping(address => struct ILilFarmBoy.User)",
+            "numberOfBytes": "32"
+          },
+          "t_mapping(t_enum(Phase)3216,t_struct(Mint)3229_storage)": {
+            "label": "mapping(enum ILilFarmBoy.Phase => struct ILilFarmBoy.Mint)",
+            "numberOfBytes": "32"
+          },
+          "t_mapping(t_enum(Phase)3216,t_uint256)": {
+            "label": "mapping(enum ILilFarmBoy.Phase => uint256)",
+            "numberOfBytes": "32"
+          },
+          "t_string_storage": {
+            "label": "string",
+            "numberOfBytes": "32"
+          },
+          "t_struct(Mint)3229_storage": {
+            "label": "struct ILilFarmBoy.Mint",
+            "members": [
+              {
+                "label": "price",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "0"
+              },
+              {
+                "label": "maxSupply",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "1"
+              },
+              {
+                "label": "maxWallet",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "2"
+              },
+              {
+                "label": "totalMinted",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "3"
+              },
+              {
+                "label": "phaseEnd",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "4"
+              },
+              {
+                "label": "merkleRoot",
+                "type": "t_bytes32",
+                "offset": 0,
+                "slot": "5"
+              }
+            ],
+            "numberOfBytes": "192"
+          },
+          "t_struct(Nft)3240_storage": {
+            "label": "struct ILilFarmBoy.Nft",
+            "members": [
+              {
+                "label": "maxSupply",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "0"
+              },
+              {
+                "label": "burned",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "1"
+              },
+              {
+                "label": "treasury",
+                "type": "t_address",
+                "offset": 0,
+                "slot": "2"
+              },
+              {
+                "label": "sale",
+                "type": "t_bool",
+                "offset": 20,
+                "slot": "2"
+              },
+              {
+                "label": "baseUri",
+                "type": "t_string_storage",
+                "offset": 0,
+                "slot": "3"
+              }
+            ],
+            "numberOfBytes": "128"
+          },
+          "t_struct(User)3254_storage": {
+            "label": "struct ILilFarmBoy.User",
+            "members": [
+              {
+                "label": "mintCount",
+                "type": "t_mapping(t_enum(Phase)3216,t_uint256)",
+                "offset": 0,
+                "slot": "0"
+              },
+              {
+                "label": "farmerPhaseAllocation",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "1"
+              },
+              {
+                "label": "farmerPhaseMinted",
+                "type": "t_bool",
+                "offset": 0,
+                "slot": "2"
+              },
+              {
+                "label": "earlyPhaseMinted",
+                "type": "t_bool",
+                "offset": 1,
+                "slot": "2"
+              },
+              {
+                "label": "totalBurned",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "3"
+              }
+            ],
+            "numberOfBytes": "128"
+          },
+          "t_uint256": {
+            "label": "uint256",
+            "numberOfBytes": "32"
+          },
+          "t_uint8": {
+            "label": "uint8",
+            "numberOfBytes": "1"
+          }
+        }
+      }
+    },
+    "ef36a447ae8720e5fc9b850e537f97deb24b4d25c7421ca5f70b6ed0f4b2cdd6": {
+      "address": "0x339aD6890Dd5525a1AA1127C05437d1457d8b899",
+      "txHash": "0x3494b9053195485d446959531c1fa03424356d4362dba627bb448af44a9bb02e",
+      "layout": {
+        "solcVersion": "0.8.17",
+        "storage": [
+          {
+            "label": "_initialized",
+            "offset": 0,
+            "slot": "0",
+            "type": "t_uint8",
+            "contract": "Initializable",
+            "src": "@openzeppelin/contracts-upgradeable/proxy/utils/Initializable.sol:62",
+            "retypedFrom": "bool"
+          },
+          {
+            "label": "_initializing",
+            "offset": 1,
+            "slot": "0",
+            "type": "t_bool",
+            "contract": "Initializable",
+            "src": "@openzeppelin/contracts-upgradeable/proxy/utils/Initializable.sol:67"
+          },
+          {
+            "label": "__gap",
+            "offset": 0,
+            "slot": "1",
+            "type": "t_array(t_uint256)50_storage",
+            "contract": "ContextUpgradeable",
+            "src": "@openzeppelin/contracts-upgradeable/utils/ContextUpgradeable.sol:36"
+          },
+          {
+            "label": "_owner",
+            "offset": 0,
+            "slot": "51",
+            "type": "t_address",
+            "contract": "OwnableUpgradeable",
+            "src": "@openzeppelin/contracts-upgradeable/access/OwnableUpgradeable.sol:22"
+          },
+          {
+            "label": "__gap",
+            "offset": 0,
+            "slot": "52",
+            "type": "t_array(t_uint256)49_storage",
+            "contract": "OwnableUpgradeable",
+            "src": "@openzeppelin/contracts-upgradeable/access/OwnableUpgradeable.sol:94"
+          },
+          {
+            "label": "lilFarmBoy",
+            "offset": 0,
+            "slot": "101",
+            "type": "t_struct(Nft)4840_storage",
+            "contract": "LilFarmBoy",
+            "src": "contracts/main-collection/LilFarmBoy.sol:23"
+          },
+          {
+            "label": "currMintPhase",
+            "offset": 0,
+            "slot": "105",
+            "type": "t_enum(Phase)4816",
+            "contract": "LilFarmBoy",
+            "src": "contracts/main-collection/LilFarmBoy.sol:24"
+          },
+          {
+            "label": "mintPhaseData",
+            "offset": 0,
+            "slot": "106",
+            "type": "t_mapping(t_enum(Phase)4816,t_struct(Mint)4829_storage)",
+            "contract": "LilFarmBoy",
+            "src": "contracts/main-collection/LilFarmBoy.sol:26"
+          },
+          {
+            "label": "userData",
+            "offset": 0,
+            "slot": "107",
+            "type": "t_mapping(t_address,t_struct(User)4854_storage)",
+            "contract": "LilFarmBoy",
+            "src": "contracts/main-collection/LilFarmBoy.sol:27"
+          },
+          {
+            "label": "allowedTeamAddress",
+            "offset": 0,
+            "slot": "108",
+            "type": "t_mapping(t_address,t_bool)",
+            "contract": "LilFarmBoy",
+            "src": "contracts/main-collection/LilFarmBoy.sol:28"
+          }
+        ],
+        "types": {
+          "t_address": {
+            "label": "address",
+            "numberOfBytes": "20"
+          },
+          "t_array(t_uint256)49_storage": {
+            "label": "uint256[49]",
+            "numberOfBytes": "1568"
+          },
+          "t_array(t_uint256)50_storage": {
+            "label": "uint256[50]",
+            "numberOfBytes": "1600"
+          },
+          "t_bool": {
+            "label": "bool",
+            "numberOfBytes": "1"
+          },
+          "t_bytes32": {
+            "label": "bytes32",
+            "numberOfBytes": "32"
+          },
+          "t_enum(Phase)4816": {
+            "label": "enum ILilFarmBoy.Phase",
+            "members": [
+              "TEAM",
+              "FARMER",
+              "EARLY",
+              "WHITELIST",
+              "PUBLIC"
+            ],
+            "numberOfBytes": "1"
+          },
+          "t_mapping(t_address,t_bool)": {
+            "label": "mapping(address => bool)",
+            "numberOfBytes": "32"
+          },
+          "t_mapping(t_address,t_struct(User)4854_storage)": {
+            "label": "mapping(address => struct ILilFarmBoy.User)",
+            "numberOfBytes": "32"
+          },
+          "t_mapping(t_enum(Phase)4816,t_struct(Mint)4829_storage)": {
+            "label": "mapping(enum ILilFarmBoy.Phase => struct ILilFarmBoy.Mint)",
+            "numberOfBytes": "32"
+          },
+          "t_mapping(t_enum(Phase)4816,t_uint256)": {
+            "label": "mapping(enum ILilFarmBoy.Phase => uint256)",
+            "numberOfBytes": "32"
+          },
+          "t_string_storage": {
+            "label": "string",
+            "numberOfBytes": "32"
+          },
+          "t_struct(Mint)4829_storage": {
+            "label": "struct ILilFarmBoy.Mint",
+            "members": [
+              {
+                "label": "price",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "0"
+              },
+              {
+                "label": "maxSupply",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "1"
+              },
+              {
+                "label": "maxWallet",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "2"
+              },
+              {
+                "label": "totalMinted",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "3"
+              },
+              {
+                "label": "phaseEnd",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "4"
+              },
+              {
+                "label": "merkleRoot",
+                "type": "t_bytes32",
+                "offset": 0,
+                "slot": "5"
+              }
+            ],
+            "numberOfBytes": "192"
+          },
+          "t_struct(Nft)4840_storage": {
+            "label": "struct ILilFarmBoy.Nft",
+            "members": [
+              {
+                "label": "maxSupply",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "0"
+              },
+              {
+                "label": "burned",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "1"
+              },
+              {
+                "label": "treasury",
+                "type": "t_address",
+                "offset": 0,
+                "slot": "2"
+              },
+              {
+                "label": "sale",
+                "type": "t_bool",
+                "offset": 20,
+                "slot": "2"
+              },
+              {
+                "label": "baseUri",
+                "type": "t_string_storage",
+                "offset": 0,
+                "slot": "3"
+              }
+            ],
+            "numberOfBytes": "128"
+          },
+          "t_struct(User)4854_storage": {
+            "label": "struct ILilFarmBoy.User",
+            "members": [
+              {
+                "label": "mintCount",
+                "type": "t_mapping(t_enum(Phase)4816,t_uint256)",
+                "offset": 0,
+                "slot": "0"
+              },
+              {
+                "label": "farmerPhaseAllocation",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "1"
+              },
+              {
+                "label": "farmerPhaseMinted",
+                "type": "t_bool",
+                "offset": 0,
+                "slot": "2"
+              },
+              {
+                "label": "earlyPhaseMinted",
+                "type": "t_bool",
+                "offset": 1,
+                "slot": "2"
+              },
+              {
+                "label": "totalBurned",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "3"
+              }
+            ],
+            "numberOfBytes": "128"
+          },
+          "t_uint256": {
+            "label": "uint256",
+            "numberOfBytes": "32"
+          },
+          "t_uint8": {
+            "label": "uint8",
+            "numberOfBytes": "1"
+          }
+        }
+      }
+    },
+    "03968e5af4f5e4adfdc138ca8bd0bb65f2d509cac7443956817eb50fcc17458a": {
+      "address": "0x2044ce01641c825d66eE160152b63cA8545eF640",
+      "txHash": "0xc01749b9cfde312a9c6fc158fc626030215e1ba48611d8278091a67630bc688e",
+      "layout": {
+        "solcVersion": "0.8.17",
+        "storage": [
+          {
+            "label": "_initialized",
+            "offset": 0,
+            "slot": "0",
+            "type": "t_uint8",
+            "contract": "Initializable",
+            "src": "@openzeppelin/contracts-upgradeable/proxy/utils/Initializable.sol:62",
+            "retypedFrom": "bool"
+          },
+          {
+            "label": "_initializing",
+            "offset": 1,
+            "slot": "0",
+            "type": "t_bool",
+            "contract": "Initializable",
+            "src": "@openzeppelin/contracts-upgradeable/proxy/utils/Initializable.sol:67"
+          },
+          {
+            "label": "__gap",
+            "offset": 0,
+            "slot": "1",
+            "type": "t_array(t_uint256)50_storage",
+            "contract": "ContextUpgradeable",
+            "src": "@openzeppelin/contracts-upgradeable/utils/ContextUpgradeable.sol:36"
+          },
+          {
+            "label": "_owner",
+            "offset": 0,
+            "slot": "51",
+            "type": "t_address",
+            "contract": "OwnableUpgradeable",
+            "src": "@openzeppelin/contracts-upgradeable/access/OwnableUpgradeable.sol:22"
+          },
+          {
+            "label": "__gap",
+            "offset": 0,
+            "slot": "52",
+            "type": "t_array(t_uint256)49_storage",
+            "contract": "OwnableUpgradeable",
+            "src": "@openzeppelin/contracts-upgradeable/access/OwnableUpgradeable.sol:94"
+          },
+          {
+            "label": "pof",
+            "offset": 0,
+            "slot": "101",
+            "type": "t_struct(System)4383_storage",
+            "contract": "ProofOfFunds",
+            "src": "contracts/proof-of-funds/ProofOfFunds.sol:10"
+          },
+          {
+            "label": "roleAddress",
+            "offset": 0,
+            "slot": "107",
+            "type": "t_mapping(t_enum(Roles)4360,t_address)",
+            "contract": "ProofOfFunds",
+            "src": "contracts/proof-of-funds/ProofOfFunds.sol:12"
+          },
+          {
+            "label": "tokenData",
+            "offset": 0,
+            "slot": "108",
+            "type": "t_mapping(t_string_memory_ptr,t_struct(Token)4368_storage)",
+            "contract": "ProofOfFunds",
+            "src": "contracts/proof-of-funds/ProofOfFunds.sol:13"
+          },
+          {
+            "label": "signerData",
+            "offset": 0,
+            "slot": "109",
+            "type": "t_mapping(t_address,t_struct(Signers)4392_storage)",
+            "contract": "ProofOfFunds",
+            "src": "contracts/proof-of-funds/ProofOfFunds.sol:14"
+          },
+          {
+            "label": "withdrawTransaction",
+            "offset": 0,
+            "slot": "110",
+            "type": "t_mapping(t_uint256,t_struct(WithdrawTransaction)4413_storage)",
+            "contract": "ProofOfFunds",
+            "src": "contracts/proof-of-funds/ProofOfFunds.sol:15"
+          },
+          {
+            "label": "signerTransaction",
+            "offset": 0,
+            "slot": "111",
+            "type": "t_mapping(t_uint256,t_struct(SignerTransaction)4433_storage)",
+            "contract": "ProofOfFunds",
+            "src": "contracts/proof-of-funds/ProofOfFunds.sol:16"
+          }
+        ],
+        "types": {
+          "t_address": {
+            "label": "address",
+            "numberOfBytes": "20"
+          },
+          "t_array(t_address)dyn_storage": {
+            "label": "address[]",
+            "numberOfBytes": "32"
+          },
+          "t_array(t_string_storage)dyn_storage": {
+            "label": "string[]",
+            "numberOfBytes": "32"
+          },
+          "t_array(t_uint256)49_storage": {
+            "label": "uint256[49]",
+            "numberOfBytes": "1568"
+          },
+          "t_array(t_uint256)50_storage": {
+            "label": "uint256[50]",
+            "numberOfBytes": "1600"
+          },
+          "t_bool": {
+            "label": "bool",
+            "numberOfBytes": "1"
+          },
+          "t_enum(Roles)4360": {
+            "label": "enum IProofOfFunds.Roles",
+            "members": [
+              "TEAM",
+              "PRODUCT",
+              "COMMUNITY",
+              "OPERATIONS"
+            ],
+            "numberOfBytes": "1"
+          },
+          "t_mapping(t_address,t_bool)": {
+            "label": "mapping(address => bool)",
+            "numberOfBytes": "32"
+          },
+          "t_mapping(t_address,t_struct(Signers)4392_storage)": {
+            "label": "mapping(address => struct IProofOfFunds.Signers)",
+            "numberOfBytes": "32"
+          },
+          "t_mapping(t_bool,t_array(t_address)dyn_storage)": {
+            "label": "mapping(bool => address[])",
+            "numberOfBytes": "32"
+          },
+          "t_mapping(t_enum(Roles)4360,t_address)": {
+            "label": "mapping(enum IProofOfFunds.Roles => address)",
+            "numberOfBytes": "32"
+          },
+          "t_mapping(t_string_memory_ptr,t_struct(Token)4368_storage)": {
+            "label": "mapping(string => struct IProofOfFunds.Token)",
+            "numberOfBytes": "32"
+          },
+          "t_mapping(t_uint256,t_struct(SignerTransaction)4433_storage)": {
+            "label": "mapping(uint256 => struct IProofOfFunds.SignerTransaction)",
+            "numberOfBytes": "32"
+          },
+          "t_mapping(t_uint256,t_struct(WithdrawTransaction)4413_storage)": {
+            "label": "mapping(uint256 => struct IProofOfFunds.WithdrawTransaction)",
+            "numberOfBytes": "32"
+          },
+          "t_string_memory_ptr": {
+            "label": "string",
+            "numberOfBytes": "32"
+          },
+          "t_string_storage": {
+            "label": "string",
+            "numberOfBytes": "32"
+          },
+          "t_struct(SignerTransaction)4433_storage": {
+            "label": "struct IProofOfFunds.SignerTransaction",
+            "members": [
+              {
+                "label": "signList",
+                "type": "t_mapping(t_bool,t_array(t_address)dyn_storage)",
+                "offset": 0,
+                "slot": "0"
+              },
+              {
+                "label": "hasSigned",
+                "type": "t_mapping(t_address,t_bool)",
+                "offset": 0,
+                "slot": "1"
+              },
+              {
+                "label": "signerAddress",
+                "type": "t_address",
+                "offset": 0,
+                "slot": "2"
+              },
+              {
+                "label": "name",
+                "type": "t_string_storage",
+                "offset": 0,
+                "slot": "3"
+              },
+              {
+                "label": "kyc",
+                "type": "t_string_storage",
+                "offset": 0,
+                "slot": "4"
+              },
+              {
+                "label": "timeCreated",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "5"
+              },
+              {
+                "label": "active",
+                "type": "t_bool",
+                "offset": 0,
+                "slot": "6"
+              }
+            ],
+            "numberOfBytes": "224"
+          },
+          "t_struct(Signers)4392_storage": {
+            "label": "struct IProofOfFunds.Signers",
+            "members": [
+              {
+                "label": "walletAddress",
+                "type": "t_address",
+                "offset": 0,
+                "slot": "0"
+              },
+              {
+                "label": "allowed",
+                "type": "t_bool",
+                "offset": 20,
+                "slot": "0"
+              },
+              {
+                "label": "name",
+                "type": "t_string_storage",
+                "offset": 0,
+                "slot": "1"
+              },
+              {
+                "label": "kyc",
+                "type": "t_string_storage",
+                "offset": 0,
+                "slot": "2"
+              }
+            ],
+            "numberOfBytes": "96"
+          },
+          "t_struct(System)4383_storage": {
+            "label": "struct IProofOfFunds.System",
+            "members": [
+              {
+                "label": "noOfSigners",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "0"
+              },
+              {
+                "label": "twTransaction",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "1"
+              },
+              {
+                "label": "tsTransaction",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "2"
+              },
+              {
+                "label": "timeToSign",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "3"
+              },
+              {
+                "label": "registeredSigners",
+                "type": "t_array(t_address)dyn_storage",
+                "offset": 0,
+                "slot": "4"
+              },
+              {
+                "label": "registeredToken",
+                "type": "t_array(t_string_storage)dyn_storage",
+                "offset": 0,
+                "slot": "5"
+              }
+            ],
+            "numberOfBytes": "192"
+          },
+          "t_struct(Token)4368_storage": {
+            "label": "struct IProofOfFunds.Token",
+            "members": [
+              {
+                "label": "contractAddress",
+                "type": "t_address",
+                "offset": 0,
+                "slot": "0"
+              },
+              {
+                "label": "balance",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "1"
+              }
+            ],
+            "numberOfBytes": "64"
+          },
+          "t_struct(WithdrawTransaction)4413_storage": {
+            "label": "struct IProofOfFunds.WithdrawTransaction",
+            "members": [
+              {
+                "label": "signList",
+                "type": "t_mapping(t_bool,t_array(t_address)dyn_storage)",
+                "offset": 0,
+                "slot": "0"
+              },
+              {
+                "label": "hasSigned",
+                "type": "t_mapping(t_address,t_bool)",
+                "offset": 0,
+                "slot": "1"
+              },
+              {
+                "label": "amount",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "2"
+              },
+              {
+                "label": "timeCreated",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "3"
+              },
+              {
+                "label": "token",
+                "type": "t_string_storage",
+                "offset": 0,
+                "slot": "4"
+              },
+              {
+                "label": "receiver",
+                "type": "t_enum(Roles)4360",
+                "offset": 0,
+                "slot": "5"
+              },
+              {
+                "label": "active",
+                "type": "t_bool",
+                "offset": 1,
+                "slot": "5"
+              }
+            ],
+            "numberOfBytes": "192"
+          },
+          "t_uint256": {
+            "label": "uint256",
+            "numberOfBytes": "32"
+          },
+          "t_uint8": {
+            "label": "uint8",
+            "numberOfBytes": "1"
+          }
+        }
+      }
+    },
+    "3fef689d77ddb47fc6095fc0f37159003cf28f01446d0e108da38d5150571114": {
+      "address": "0xFCa16681FDdd8267a896D70a43dc2d65c4B068C2",
+      "txHash": "0x2d64f50d4bc262c2e124107616cb018eddf910839d5df509efc8408e515ee4ea",
+      "layout": {
+        "solcVersion": "0.8.17",
+        "storage": [
+          {
+            "label": "_initialized",
+            "offset": 0,
+            "slot": "0",
+            "type": "t_uint8",
+            "contract": "Initializable",
+            "src": "@openzeppelin/contracts-upgradeable/proxy/utils/Initializable.sol:62",
+            "retypedFrom": "bool"
+          },
+          {
+            "label": "_initializing",
+            "offset": 1,
+            "slot": "0",
+            "type": "t_bool",
+            "contract": "Initializable",
+            "src": "@openzeppelin/contracts-upgradeable/proxy/utils/Initializable.sol:67"
+          },
+          {
+            "label": "__gap",
+            "offset": 0,
+            "slot": "1",
+            "type": "t_array(t_uint256)50_storage",
+            "contract": "ContextUpgradeable",
+            "src": "@openzeppelin/contracts-upgradeable/utils/ContextUpgradeable.sol:36"
+          },
+          {
+            "label": "_owner",
+            "offset": 0,
+            "slot": "51",
+            "type": "t_address",
+            "contract": "OwnableUpgradeable",
+            "src": "@openzeppelin/contracts-upgradeable/access/OwnableUpgradeable.sol:22"
+          },
+          {
+            "label": "__gap",
+            "offset": 0,
+            "slot": "52",
+            "type": "t_array(t_uint256)49_storage",
+            "contract": "OwnableUpgradeable",
+            "src": "@openzeppelin/contracts-upgradeable/access/OwnableUpgradeable.sol:94"
+          },
+          {
+            "label": "lilFarmBoy",
+            "offset": 0,
+            "slot": "101",
+            "type": "t_struct(Nft)3219_storage",
+            "contract": "LilFarmBoy",
+            "src": "contracts/main-collection/LilFarmBoy.sol:23"
+          },
+          {
+            "label": "currMintPhase",
+            "offset": 0,
+            "slot": "105",
+            "type": "t_enum(Phase)3195",
+            "contract": "LilFarmBoy",
+            "src": "contracts/main-collection/LilFarmBoy.sol:24"
+          },
+          {
+            "label": "mintPhaseData",
+            "offset": 0,
+            "slot": "106",
+            "type": "t_mapping(t_enum(Phase)3195,t_struct(Mint)3208_storage)",
+            "contract": "LilFarmBoy",
+            "src": "contracts/main-collection/LilFarmBoy.sol:26"
+          },
+          {
+            "label": "userData",
+            "offset": 0,
+            "slot": "107",
+            "type": "t_mapping(t_address,t_struct(User)3233_storage)",
+            "contract": "LilFarmBoy",
+            "src": "contracts/main-collection/LilFarmBoy.sol:27"
+          },
+          {
+            "label": "allowedTeamAddress",
+            "offset": 0,
+            "slot": "108",
+            "type": "t_mapping(t_address,t_bool)",
+            "contract": "LilFarmBoy",
+            "src": "contracts/main-collection/LilFarmBoy.sol:28"
+          }
+        ],
+        "types": {
+          "t_address": {
+            "label": "address",
+            "numberOfBytes": "20"
+          },
+          "t_array(t_uint256)49_storage": {
+            "label": "uint256[49]",
+            "numberOfBytes": "1568"
+          },
+          "t_array(t_uint256)50_storage": {
+            "label": "uint256[50]",
+            "numberOfBytes": "1600"
+          },
+          "t_bool": {
+            "label": "bool",
+            "numberOfBytes": "1"
+          },
+          "t_bytes32": {
+            "label": "bytes32",
+            "numberOfBytes": "32"
+          },
+          "t_enum(Phase)3195": {
+            "label": "enum ILilFarmBoy.Phase",
+            "members": [
+              "TEAM",
+              "FARMER",
+              "EARLY",
+              "WHITELIST",
+              "PUBLIC"
+            ],
+            "numberOfBytes": "1"
+          },
+          "t_mapping(t_address,t_bool)": {
+            "label": "mapping(address => bool)",
+            "numberOfBytes": "32"
+          },
+          "t_mapping(t_address,t_struct(User)3233_storage)": {
+            "label": "mapping(address => struct ILilFarmBoy.User)",
+            "numberOfBytes": "32"
+          },
+          "t_mapping(t_enum(Phase)3195,t_struct(Mint)3208_storage)": {
+            "label": "mapping(enum ILilFarmBoy.Phase => struct ILilFarmBoy.Mint)",
+            "numberOfBytes": "32"
+          },
+          "t_mapping(t_enum(Phase)3195,t_uint256)": {
+            "label": "mapping(enum ILilFarmBoy.Phase => uint256)",
+            "numberOfBytes": "32"
+          },
+          "t_string_storage": {
+            "label": "string",
+            "numberOfBytes": "32"
+          },
+          "t_struct(Mint)3208_storage": {
+            "label": "struct ILilFarmBoy.Mint",
+            "members": [
+              {
+                "label": "price",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "0"
+              },
+              {
+                "label": "maxSupply",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "1"
+              },
+              {
+                "label": "maxWallet",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "2"
+              },
+              {
+                "label": "totalMinted",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "3"
+              },
+              {
+                "label": "phaseEnd",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "4"
+              },
+              {
+                "label": "merkleRoot",
+                "type": "t_bytes32",
+                "offset": 0,
+                "slot": "5"
+              }
+            ],
+            "numberOfBytes": "192"
+          },
+          "t_struct(Nft)3219_storage": {
+            "label": "struct ILilFarmBoy.Nft",
+            "members": [
+              {
+                "label": "maxSupply",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "0"
+              },
+              {
+                "label": "burned",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "1"
+              },
+              {
+                "label": "treasury",
+                "type": "t_address",
+                "offset": 0,
+                "slot": "2"
+              },
+              {
+                "label": "sale",
+                "type": "t_bool",
+                "offset": 20,
+                "slot": "2"
+              },
+              {
+                "label": "baseUri",
+                "type": "t_string_storage",
+                "offset": 0,
+                "slot": "3"
+              }
+            ],
+            "numberOfBytes": "128"
+          },
+          "t_struct(User)3233_storage": {
+            "label": "struct ILilFarmBoy.User",
+            "members": [
+              {
+                "label": "mintCount",
+                "type": "t_mapping(t_enum(Phase)3195,t_uint256)",
+                "offset": 0,
+                "slot": "0"
+              },
+              {
+                "label": "farmerPhaseAllocation",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "1"
+              },
+              {
+                "label": "farmerPhaseMinted",
+                "type": "t_bool",
+                "offset": 0,
+                "slot": "2"
+              },
+              {
+                "label": "earlyPhaseMinted",
+                "type": "t_bool",
+                "offset": 1,
+                "slot": "2"
+              },
+              {
+                "label": "totalBurned",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "3"
+              }
+            ],
+            "numberOfBytes": "128"
+          },
+          "t_uint256": {
+            "label": "uint256",
+            "numberOfBytes": "32"
+          },
+          "t_uint8": {
+            "label": "uint8",
+            "numberOfBytes": "1"
+          }
+        }
+      }
+    },
+    "47647754aeb801f5254a435e43506849b8c36dbbceb8b1ff7efaef797b67f27c": {
+      "address": "0x62801c091FCe028AccC31B0Ef22784511074A0F6",
+      "txHash": "0x53b6cc57fa0b86dc76ad0a50d4cb2ee2e422bab79bca58310b0b92a6d81e4e72",
+      "layout": {
+        "solcVersion": "0.8.17",
+        "storage": [
+          {
+            "label": "_initialized",
+            "offset": 0,
+            "slot": "0",
+            "type": "t_uint8",
+            "contract": "Initializable",
+            "src": "@openzeppelin/contracts-upgradeable/proxy/utils/Initializable.sol:62",
+            "retypedFrom": "bool"
+          },
+          {
+            "label": "_initializing",
+            "offset": 1,
+            "slot": "0",
+            "type": "t_bool",
+            "contract": "Initializable",
+            "src": "@openzeppelin/contracts-upgradeable/proxy/utils/Initializable.sol:67"
+          },
+          {
+            "label": "__gap",
+            "offset": 0,
+            "slot": "1",
+            "type": "t_array(t_uint256)50_storage",
+            "contract": "ContextUpgradeable",
+            "src": "@openzeppelin/contracts-upgradeable/utils/ContextUpgradeable.sol:36"
+          },
+          {
+            "label": "_owner",
+            "offset": 0,
+            "slot": "51",
+            "type": "t_address",
+            "contract": "OwnableUpgradeable",
+            "src": "@openzeppelin/contracts-upgradeable/access/OwnableUpgradeable.sol:22"
+          },
+          {
+            "label": "__gap",
+            "offset": 0,
+            "slot": "52",
+            "type": "t_array(t_uint256)49_storage",
+            "contract": "OwnableUpgradeable",
+            "src": "@openzeppelin/contracts-upgradeable/access/OwnableUpgradeable.sol:94"
+          },
+          {
+            "label": "lilFarmBoy",
+            "offset": 0,
+            "slot": "101",
+            "type": "t_struct(Nft)4430_storage",
+            "contract": "LilFarmBoy",
+            "src": "contracts/main-collection/LilFarmBoy.sol:22"
+          },
+          {
+            "label": "currMintPhase",
+            "offset": 0,
+            "slot": "105",
+            "type": "t_enum(Phase)4406",
+            "contract": "LilFarmBoy",
+            "src": "contracts/main-collection/LilFarmBoy.sol:23"
+          },
+          {
+            "label": "mintPhaseData",
+            "offset": 0,
+            "slot": "106",
+            "type": "t_mapping(t_enum(Phase)4406,t_struct(Mint)4419_storage)",
+            "contract": "LilFarmBoy",
+            "src": "contracts/main-collection/LilFarmBoy.sol:25"
+          },
+          {
+            "label": "userData",
+            "offset": 0,
+            "slot": "107",
+            "type": "t_mapping(t_address,t_struct(User)4444_storage)",
+            "contract": "LilFarmBoy",
+            "src": "contracts/main-collection/LilFarmBoy.sol:26"
+          },
+          {
+            "label": "allowedTeamAddress",
+            "offset": 0,
+            "slot": "108",
+            "type": "t_mapping(t_address,t_bool)",
+            "contract": "LilFarmBoy",
+            "src": "contracts/main-collection/LilFarmBoy.sol:27"
+          }
+        ],
+        "types": {
+          "t_address": {
+            "label": "address",
+            "numberOfBytes": "20"
+          },
+          "t_array(t_uint256)49_storage": {
+            "label": "uint256[49]",
+            "numberOfBytes": "1568"
+          },
+          "t_array(t_uint256)50_storage": {
+            "label": "uint256[50]",
+            "numberOfBytes": "1600"
+          },
+          "t_bool": {
+            "label": "bool",
+            "numberOfBytes": "1"
+          },
+          "t_bytes32": {
+            "label": "bytes32",
+            "numberOfBytes": "32"
+          },
+          "t_enum(Phase)4406": {
+            "label": "enum ILilFarmBoy.Phase",
+            "members": [
+              "TEAM",
+              "FARMER",
+              "EARLY",
+              "WHITELIST",
+              "PUBLIC"
+            ],
+            "numberOfBytes": "1"
+          },
+          "t_mapping(t_address,t_bool)": {
+            "label": "mapping(address => bool)",
+            "numberOfBytes": "32"
+          },
+          "t_mapping(t_address,t_struct(User)4444_storage)": {
+            "label": "mapping(address => struct ILilFarmBoy.User)",
+            "numberOfBytes": "32"
+          },
+          "t_mapping(t_enum(Phase)4406,t_struct(Mint)4419_storage)": {
+            "label": "mapping(enum ILilFarmBoy.Phase => struct ILilFarmBoy.Mint)",
+            "numberOfBytes": "32"
+          },
+          "t_mapping(t_enum(Phase)4406,t_uint256)": {
+            "label": "mapping(enum ILilFarmBoy.Phase => uint256)",
+            "numberOfBytes": "32"
+          },
+          "t_string_storage": {
+            "label": "string",
+            "numberOfBytes": "32"
+          },
+          "t_struct(Mint)4419_storage": {
+            "label": "struct ILilFarmBoy.Mint",
+            "members": [
+              {
+                "label": "price",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "0"
+              },
+              {
+                "label": "maxSupply",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "1"
+              },
+              {
+                "label": "maxWallet",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "2"
+              },
+              {
+                "label": "totalMinted",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "3"
+              },
+              {
+                "label": "phaseEnd",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "4"
+              },
+              {
+                "label": "merkleRoot",
+                "type": "t_bytes32",
+                "offset": 0,
+                "slot": "5"
+              }
+            ],
+            "numberOfBytes": "192"
+          },
+          "t_struct(Nft)4430_storage": {
+            "label": "struct ILilFarmBoy.Nft",
+            "members": [
+              {
+                "label": "maxSupply",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "0"
+              },
+              {
+                "label": "burned",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "1"
+              },
+              {
+                "label": "treasury",
+                "type": "t_address",
+                "offset": 0,
+                "slot": "2"
+              },
+              {
+                "label": "sale",
+                "type": "t_bool",
+                "offset": 20,
+                "slot": "2"
+              },
+              {
+                "label": "baseUri",
+                "type": "t_string_storage",
+                "offset": 0,
+                "slot": "3"
+              }
+            ],
+            "numberOfBytes": "128"
+          },
+          "t_struct(User)4444_storage": {
+            "label": "struct ILilFarmBoy.User",
+            "members": [
+              {
+                "label": "mintCount",
+                "type": "t_mapping(t_enum(Phase)4406,t_uint256)",
+                "offset": 0,
+                "slot": "0"
+              },
+              {
+                "label": "farmerPhaseAllocation",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "1"
+              },
+              {
+                "label": "farmerPhaseMinted",
+                "type": "t_bool",
+                "offset": 0,
+                "slot": "2"
+              },
+              {
+                "label": "earlyPhaseMinted",
+                "type": "t_bool",
+                "offset": 1,
+                "slot": "2"
+              },
+              {
+                "label": "totalBurned",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "3"
+              }
+            ],
+            "numberOfBytes": "128"
+          },
+          "t_uint256": {
+            "label": "uint256",
+            "numberOfBytes": "32"
+          },
+          "t_uint8": {
+            "label": "uint8",
+            "numberOfBytes": "1"
+          }
+        }
+      }
+    },
+    "c8d905aa5cda8cf9e07fb97010cca5f5810f9aa626c92c8b243d0ad21965a456": {
+      "address": "0x3ACf44faf9619472eDB2fc0A4712DF6220ee5332",
+      "txHash": "0x9a18d701fa9aecaa460cf8b12b126d51f581545fe8e006fc2f231d4d420b4215",
+      "layout": {
+        "solcVersion": "0.8.17",
+        "storage": [
+          {
+            "label": "_initialized",
+            "offset": 0,
+            "slot": "0",
+            "type": "t_uint8",
+            "contract": "Initializable",
+            "src": "@openzeppelin/contracts-upgradeable/proxy/utils/Initializable.sol:62",
+            "retypedFrom": "bool"
+          },
+          {
+            "label": "_initializing",
+            "offset": 1,
+            "slot": "0",
+            "type": "t_bool",
+            "contract": "Initializable",
+            "src": "@openzeppelin/contracts-upgradeable/proxy/utils/Initializable.sol:67"
+          },
+          {
+            "label": "__gap",
+            "offset": 0,
+            "slot": "1",
+            "type": "t_array(t_uint256)50_storage",
+            "contract": "ContextUpgradeable",
+            "src": "@openzeppelin/contracts-upgradeable/utils/ContextUpgradeable.sol:36"
+          },
+          {
+            "label": "_owner",
+            "offset": 0,
+            "slot": "51",
+            "type": "t_address",
+            "contract": "OwnableUpgradeable",
+            "src": "@openzeppelin/contracts-upgradeable/access/OwnableUpgradeable.sol:22"
+          },
+          {
+            "label": "__gap",
+            "offset": 0,
+            "slot": "52",
+            "type": "t_array(t_uint256)49_storage",
+            "contract": "OwnableUpgradeable",
+            "src": "@openzeppelin/contracts-upgradeable/access/OwnableUpgradeable.sol:94"
+          },
+          {
+            "label": "lilFarmBoy",
+            "offset": 0,
+            "slot": "101",
+            "type": "t_struct(Nft)4383_storage",
+            "contract": "LilFarmBoyV2",
+            "src": "contracts/main-collection/LilFarmBoyV2.sol:22"
+          },
+          {
+            "label": "currMintPhase",
+            "offset": 0,
+            "slot": "106",
+            "type": "t_enum(Phase)4357",
+            "contract": "LilFarmBoyV2",
+            "src": "contracts/main-collection/LilFarmBoyV2.sol:23"
+          },
+          {
+            "label": "mintPhaseData",
+            "offset": 0,
+            "slot": "107",
+            "type": "t_mapping(t_enum(Phase)4357,t_struct(Mint)4370_storage)",
+            "contract": "LilFarmBoyV2",
+            "src": "contracts/main-collection/LilFarmBoyV2.sol:25"
+          },
+          {
+            "label": "userData",
+            "offset": 0,
+            "slot": "108",
+            "type": "t_mapping(t_address,t_struct(User)4397_storage)",
+            "contract": "LilFarmBoyV2",
+            "src": "contracts/main-collection/LilFarmBoyV2.sol:26"
+          },
+          {
+            "label": "allowedTeamAddress",
+            "offset": 0,
+            "slot": "109",
+            "type": "t_mapping(t_address,t_bool)",
+            "contract": "LilFarmBoyV2",
+            "src": "contracts/main-collection/LilFarmBoyV2.sol:27"
+          }
+        ],
+        "types": {
+          "t_address": {
+            "label": "address",
+            "numberOfBytes": "20"
+          },
+          "t_array(t_uint256)49_storage": {
+            "label": "uint256[49]",
+            "numberOfBytes": "1568"
+          },
+          "t_array(t_uint256)50_storage": {
+            "label": "uint256[50]",
+            "numberOfBytes": "1600"
+          },
+          "t_bool": {
+            "label": "bool",
+            "numberOfBytes": "1"
+          },
+          "t_bytes32": {
+            "label": "bytes32",
+            "numberOfBytes": "32"
+          },
+          "t_enum(Phase)4357": {
+            "label": "enum ILilFarmBoy.Phase",
+            "members": [
+              "TEAM",
+              "FARMER",
+              "EARLY",
+              "WHITELIST",
+              "PUBLIC"
+            ],
+            "numberOfBytes": "1"
+          },
+          "t_mapping(t_address,t_bool)": {
+            "label": "mapping(address => bool)",
+            "numberOfBytes": "32"
+          },
+          "t_mapping(t_address,t_struct(User)4397_storage)": {
+            "label": "mapping(address => struct ILilFarmBoy.User)",
+            "numberOfBytes": "32"
+          },
+          "t_mapping(t_enum(Phase)4357,t_struct(Mint)4370_storage)": {
+            "label": "mapping(enum ILilFarmBoy.Phase => struct ILilFarmBoy.Mint)",
+            "numberOfBytes": "32"
+          },
+          "t_mapping(t_enum(Phase)4357,t_uint256)": {
+            "label": "mapping(enum ILilFarmBoy.Phase => uint256)",
+            "numberOfBytes": "32"
+          },
+          "t_string_storage": {
+            "label": "string",
+            "numberOfBytes": "32"
+          },
+          "t_struct(Mint)4370_storage": {
+            "label": "struct ILilFarmBoy.Mint",
+            "members": [
+              {
+                "label": "price",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "0"
+              },
+              {
+                "label": "maxSupply",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "1"
+              },
+              {
+                "label": "maxWallet",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "2"
+              },
+              {
+                "label": "totalMinted",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "3"
+              },
+              {
+                "label": "phaseEnd",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "4"
+              },
+              {
+                "label": "merkleRoot",
+                "type": "t_bytes32",
+                "offset": 0,
+                "slot": "5"
+              }
+            ],
+            "numberOfBytes": "192"
+          },
+          "t_struct(Nft)4383_storage": {
+            "label": "struct ILilFarmBoy.Nft",
+            "members": [
+              {
+                "label": "maxSupply",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "0"
+              },
+              {
+                "label": "burned",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "1"
+              },
+              {
+                "label": "treasury",
+                "type": "t_address",
+                "offset": 0,
+                "slot": "2"
+              },
+              {
+                "label": "sale",
+                "type": "t_bool",
+                "offset": 20,
+                "slot": "2"
+              },
+              {
+                "label": "baseUri",
+                "type": "t_string_storage",
+                "offset": 0,
+                "slot": "3"
+              },
+              {
+                "label": "promo",
+                "type": "t_bool",
+                "offset": 0,
+                "slot": "4"
+              }
+            ],
+            "numberOfBytes": "160"
+          },
+          "t_struct(User)4397_storage": {
+            "label": "struct ILilFarmBoy.User",
+            "members": [
+              {
+                "label": "mintCount",
+                "type": "t_mapping(t_enum(Phase)4357,t_uint256)",
+                "offset": 0,
+                "slot": "0"
+              },
+              {
+                "label": "farmerPhaseAllocation",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "1"
+              },
+              {
+                "label": "farmerPhaseMinted",
+                "type": "t_bool",
+                "offset": 0,
+                "slot": "2"
+              },
+              {
+                "label": "earlyPhaseMinted",
+                "type": "t_bool",
+                "offset": 1,
+                "slot": "2"
+              },
+              {
+                "label": "totalBurned",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "3"
+              }
+            ],
+            "numberOfBytes": "128"
+          },
+          "t_uint256": {
+            "label": "uint256",
+            "numberOfBytes": "32"
+          },
+          "t_uint8": {
+            "label": "uint8",
+            "numberOfBytes": "1"
+          }
+        }
+      }
+    },
+    "dc7e5436c3bdadcf9a2e9e7bb82cfed6c651faaf4e3453204cf6ba03ee81464d": {
+      "address": "0x8F6797C41BF7244DFCD030FFf4Bd743a33Ed0806",
+      "txHash": "0x56283cb0edbf80e12066eaa5766e958fdda517198c0a5e87c0360055e6a9b4b6",
+      "layout": {
+        "solcVersion": "0.8.17",
+        "storage": [
+          {
+            "label": "_initialized",
+            "offset": 0,
+            "slot": "0",
+            "type": "t_uint8",
+            "contract": "Initializable",
+            "src": "@openzeppelin/contracts-upgradeable/proxy/utils/Initializable.sol:62",
+            "retypedFrom": "bool"
+          },
+          {
+            "label": "_initializing",
+            "offset": 1,
+            "slot": "0",
+            "type": "t_bool",
+            "contract": "Initializable",
+            "src": "@openzeppelin/contracts-upgradeable/proxy/utils/Initializable.sol:67"
+          },
+          {
+            "label": "__gap",
+            "offset": 0,
+            "slot": "1",
+            "type": "t_array(t_uint256)50_storage",
+            "contract": "ContextUpgradeable",
+            "src": "@openzeppelin/contracts-upgradeable/utils/ContextUpgradeable.sol:36"
+          },
+          {
+            "label": "_owner",
+            "offset": 0,
+            "slot": "51",
+            "type": "t_address",
+            "contract": "OwnableUpgradeable",
+            "src": "@openzeppelin/contracts-upgradeable/access/OwnableUpgradeable.sol:22"
+          },
+          {
+            "label": "__gap",
+            "offset": 0,
+            "slot": "52",
+            "type": "t_array(t_uint256)49_storage",
+            "contract": "OwnableUpgradeable",
+            "src": "@openzeppelin/contracts-upgradeable/access/OwnableUpgradeable.sol:94"
+          },
+          {
+            "label": "lilFarmBoy",
+            "offset": 0,
+            "slot": "101",
+            "type": "t_struct(Nft)3303_storage",
+            "contract": "LilFarmBoyV2",
+            "src": "contracts/main-collection/LilFarmBoyV2.sol:22"
+          },
+          {
+            "label": "currMintPhase",
+            "offset": 0,
+            "slot": "106",
+            "type": "t_enum(Phase)3277",
+            "contract": "LilFarmBoyV2",
+            "src": "contracts/main-collection/LilFarmBoyV2.sol:23"
+          },
+          {
+            "label": "mintPhaseData",
+            "offset": 0,
+            "slot": "107",
+            "type": "t_mapping(t_enum(Phase)3277,t_struct(Mint)3290_storage)",
+            "contract": "LilFarmBoyV2",
+            "src": "contracts/main-collection/LilFarmBoyV2.sol:25"
+          },
+          {
+            "label": "userData",
+            "offset": 0,
+            "slot": "108",
+            "type": "t_mapping(t_address,t_struct(User)3317_storage)",
+            "contract": "LilFarmBoyV2",
+            "src": "contracts/main-collection/LilFarmBoyV2.sol:26"
+          },
+          {
+            "label": "allowedTeamAddress",
+            "offset": 0,
+            "slot": "109",
+            "type": "t_mapping(t_address,t_bool)",
+            "contract": "LilFarmBoyV2",
+            "src": "contracts/main-collection/LilFarmBoyV2.sol:27"
+          }
+        ],
+        "types": {
+          "t_address": {
+            "label": "address",
+            "numberOfBytes": "20"
+          },
+          "t_array(t_uint256)49_storage": {
+            "label": "uint256[49]",
+            "numberOfBytes": "1568"
+          },
+          "t_array(t_uint256)50_storage": {
+            "label": "uint256[50]",
+            "numberOfBytes": "1600"
+          },
+          "t_bool": {
+            "label": "bool",
+            "numberOfBytes": "1"
+          },
+          "t_bytes32": {
+            "label": "bytes32",
+            "numberOfBytes": "32"
+          },
+          "t_enum(Phase)3277": {
+            "label": "enum ILilFarmBoy.Phase",
+            "members": [
+              "TEAM",
+              "FARMER",
+              "EARLY",
+              "WHITELIST",
+              "PUBLIC"
+            ],
+            "numberOfBytes": "1"
+          },
+          "t_mapping(t_address,t_bool)": {
+            "label": "mapping(address => bool)",
+            "numberOfBytes": "32"
+          },
+          "t_mapping(t_address,t_struct(User)3317_storage)": {
+            "label": "mapping(address => struct ILilFarmBoy.User)",
+            "numberOfBytes": "32"
+          },
+          "t_mapping(t_enum(Phase)3277,t_struct(Mint)3290_storage)": {
+            "label": "mapping(enum ILilFarmBoy.Phase => struct ILilFarmBoy.Mint)",
+            "numberOfBytes": "32"
+          },
+          "t_mapping(t_enum(Phase)3277,t_uint256)": {
+            "label": "mapping(enum ILilFarmBoy.Phase => uint256)",
+            "numberOfBytes": "32"
+          },
+          "t_string_storage": {
+            "label": "string",
+            "numberOfBytes": "32"
+          },
+          "t_struct(Mint)3290_storage": {
+            "label": "struct ILilFarmBoy.Mint",
+            "members": [
+              {
+                "label": "price",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "0"
+              },
+              {
+                "label": "maxSupply",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "1"
+              },
+              {
+                "label": "maxWallet",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "2"
+              },
+              {
+                "label": "totalMinted",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "3"
+              },
+              {
+                "label": "phaseEnd",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "4"
+              },
+              {
+                "label": "merkleRoot",
+                "type": "t_bytes32",
+                "offset": 0,
+                "slot": "5"
+              }
+            ],
+            "numberOfBytes": "192"
+          },
+          "t_struct(Nft)3303_storage": {
+            "label": "struct ILilFarmBoy.Nft",
+            "members": [
+              {
+                "label": "maxSupply",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "0"
+              },
+              {
+                "label": "burned",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "1"
+              },
+              {
+                "label": "treasury",
+                "type": "t_address",
+                "offset": 0,
+                "slot": "2"
+              },
+              {
+                "label": "sale",
+                "type": "t_bool",
+                "offset": 20,
+                "slot": "2"
+              },
+              {
+                "label": "baseUri",
+                "type": "t_string_storage",
+                "offset": 0,
+                "slot": "3"
+              },
+              {
+                "label": "promo",
+                "type": "t_bool",
+                "offset": 0,
+                "slot": "4"
+              }
+            ],
+            "numberOfBytes": "160"
+          },
+          "t_struct(User)3317_storage": {
+            "label": "struct ILilFarmBoy.User",
+            "members": [
+              {
+                "label": "mintCount",
+                "type": "t_mapping(t_enum(Phase)3277,t_uint256)",
+                "offset": 0,
+                "slot": "0"
+              },
+              {
+                "label": "farmerPhaseAllocation",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "1"
+              },
+              {
+                "label": "farmerPhaseMinted",
+                "type": "t_bool",
+                "offset": 0,
+                "slot": "2"
+              },
+              {
+                "label": "earlyPhaseMinted",
+                "type": "t_bool",
+                "offset": 1,
+                "slot": "2"
+              },
+              {
+                "label": "totalBurned",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "3"
+              }
+            ],
+            "numberOfBytes": "128"
+          },
+          "t_uint256": {
+            "label": "uint256",
+            "numberOfBytes": "32"
+          },
+          "t_uint8": {
+            "label": "uint8",
+            "numberOfBytes": "1"
+          }
+        }
+      }
+    },
+    "5fef97d5f7984ecb5e484a04265479c2079581e09e40a0e5c434737bb54cb808": {
+      "address": "0xE2dE12DDb741CE372B6e78e0495EC744f06b7E5c",
+      "txHash": "0x095e292bc717db24fb62cd457960a87d063d2da232cdc64d35ae68515d15bd3d",
+      "layout": {
+        "solcVersion": "0.8.17",
+        "storage": [
+          {
+            "label": "_initialized",
+            "offset": 0,
+            "slot": "0",
+            "type": "t_uint8",
+            "contract": "Initializable",
+            "src": "@openzeppelin/contracts-upgradeable/proxy/utils/Initializable.sol:62",
+            "retypedFrom": "bool"
+          },
+          {
+            "label": "_initializing",
+            "offset": 1,
+            "slot": "0",
+            "type": "t_bool",
+            "contract": "Initializable",
+            "src": "@openzeppelin/contracts-upgradeable/proxy/utils/Initializable.sol:67"
+          },
+          {
+            "label": "__gap",
+            "offset": 0,
+            "slot": "1",
+            "type": "t_array(t_uint256)50_storage",
+            "contract": "ContextUpgradeable",
+            "src": "@openzeppelin/contracts-upgradeable/utils/ContextUpgradeable.sol:36"
+          },
+          {
+            "label": "_owner",
+            "offset": 0,
+            "slot": "51",
+            "type": "t_address",
+            "contract": "OwnableUpgradeable",
+            "src": "@openzeppelin/contracts-upgradeable/access/OwnableUpgradeable.sol:22"
+          },
+          {
+            "label": "__gap",
+            "offset": 0,
+            "slot": "52",
+            "type": "t_array(t_uint256)49_storage",
+            "contract": "OwnableUpgradeable",
+            "src": "@openzeppelin/contracts-upgradeable/access/OwnableUpgradeable.sol:94"
+          },
+          {
+            "label": "lilFarmBoy",
+            "offset": 0,
+            "slot": "101",
+            "type": "t_struct(Nft)3307_storage",
+            "contract": "LilFarmBoyV2",
+            "src": "contracts/main-collection/LilFarmBoyV2.sol:22"
+          },
+          {
+            "label": "currMintPhase",
+            "offset": 0,
+            "slot": "106",
+            "type": "t_enum(Phase)3281",
+            "contract": "LilFarmBoyV2",
+            "src": "contracts/main-collection/LilFarmBoyV2.sol:23"
+          },
+          {
+            "label": "mintPhaseData",
+            "offset": 0,
+            "slot": "107",
+            "type": "t_mapping(t_enum(Phase)3281,t_struct(Mint)3294_storage)",
+            "contract": "LilFarmBoyV2",
+            "src": "contracts/main-collection/LilFarmBoyV2.sol:25"
+          },
+          {
+            "label": "userData",
+            "offset": 0,
+            "slot": "108",
+            "type": "t_mapping(t_address,t_struct(User)3321_storage)",
+            "contract": "LilFarmBoyV2",
+            "src": "contracts/main-collection/LilFarmBoyV2.sol:26"
+          },
+          {
+            "label": "allowedTeamAddress",
+            "offset": 0,
+            "slot": "109",
+            "type": "t_mapping(t_address,t_bool)",
+            "contract": "LilFarmBoyV2",
+            "src": "contracts/main-collection/LilFarmBoyV2.sol:27"
+          }
+        ],
+        "types": {
+          "t_address": {
+            "label": "address",
+            "numberOfBytes": "20"
+          },
+          "t_array(t_uint256)49_storage": {
+            "label": "uint256[49]",
+            "numberOfBytes": "1568"
+          },
+          "t_array(t_uint256)50_storage": {
+            "label": "uint256[50]",
+            "numberOfBytes": "1600"
+          },
+          "t_bool": {
+            "label": "bool",
+            "numberOfBytes": "1"
+          },
+          "t_bytes32": {
+            "label": "bytes32",
+            "numberOfBytes": "32"
+          },
+          "t_enum(Phase)3281": {
+            "label": "enum ILilFarmBoy.Phase",
+            "members": [
+              "TEAM",
+              "FARMER",
+              "EARLY",
+              "WHITELIST",
+              "PUBLIC"
+            ],
+            "numberOfBytes": "1"
+          },
+          "t_mapping(t_address,t_bool)": {
+            "label": "mapping(address => bool)",
+            "numberOfBytes": "32"
+          },
+          "t_mapping(t_address,t_struct(User)3321_storage)": {
+            "label": "mapping(address => struct ILilFarmBoy.User)",
+            "numberOfBytes": "32"
+          },
+          "t_mapping(t_enum(Phase)3281,t_struct(Mint)3294_storage)": {
+            "label": "mapping(enum ILilFarmBoy.Phase => struct ILilFarmBoy.Mint)",
+            "numberOfBytes": "32"
+          },
+          "t_mapping(t_enum(Phase)3281,t_uint256)": {
+            "label": "mapping(enum ILilFarmBoy.Phase => uint256)",
+            "numberOfBytes": "32"
+          },
+          "t_string_storage": {
+            "label": "string",
+            "numberOfBytes": "32"
+          },
+          "t_struct(Mint)3294_storage": {
+            "label": "struct ILilFarmBoy.Mint",
+            "members": [
+              {
+                "label": "price",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "0"
+              },
+              {
+                "label": "maxSupply",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "1"
+              },
+              {
+                "label": "maxWallet",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "2"
+              },
+              {
+                "label": "totalMinted",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "3"
+              },
+              {
+                "label": "phaseEnd",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "4"
+              },
+              {
+                "label": "merkleRoot",
+                "type": "t_bytes32",
+                "offset": 0,
+                "slot": "5"
+              }
+            ],
+            "numberOfBytes": "192"
+          },
+          "t_struct(Nft)3307_storage": {
+            "label": "struct ILilFarmBoy.Nft",
+            "members": [
+              {
+                "label": "maxSupply",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "0"
+              },
+              {
+                "label": "burned",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "1"
+              },
+              {
+                "label": "treasury",
+                "type": "t_address",
+                "offset": 0,
+                "slot": "2"
+              },
+              {
+                "label": "sale",
+                "type": "t_bool",
+                "offset": 20,
+                "slot": "2"
+              },
+              {
+                "label": "baseUri",
+                "type": "t_string_storage",
+                "offset": 0,
+                "slot": "3"
+              },
+              {
+                "label": "promo",
+                "type": "t_bool",
+                "offset": 0,
+                "slot": "4"
+              }
+            ],
+            "numberOfBytes": "160"
+          },
+          "t_struct(User)3321_storage": {
+            "label": "struct ILilFarmBoy.User",
+            "members": [
+              {
+                "label": "mintCount",
+                "type": "t_mapping(t_enum(Phase)3281,t_uint256)",
+                "offset": 0,
+                "slot": "0"
+              },
+              {
+                "label": "farmerPhaseAllocation",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "1"
+              },
+              {
+                "label": "farmerPhaseMinted",
+                "type": "t_bool",
+                "offset": 0,
+                "slot": "2"
+              },
+              {
+                "label": "earlyPhaseMinted",
+                "type": "t_bool",
+                "offset": 1,
+                "slot": "2"
+              },
+              {
+                "label": "totalBurned",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "3"
+              }
+            ],
+            "numberOfBytes": "128"
+          },
+          "t_uint256": {
+            "label": "uint256",
+            "numberOfBytes": "32"
+          },
+          "t_uint8": {
+            "label": "uint8",
+            "numberOfBytes": "1"
+          }
+        }
+      }
+    },
+    "a7ff098da565ebfcff8954acf86ef15c692c94a0109002b9d1cb0c088dd83b01": {
+      "address": "0x500c3282bc8B984839F7442ba1fc362dD6aFa7E8",
+      "txHash": "0xa63b2585ec4b5a35e9d28a2b60195e77479d1070e1d5325892b48183b36c03fd",
+      "layout": {
+        "solcVersion": "0.8.17",
+        "storage": [
+          {
+            "label": "_initialized",
+            "offset": 0,
+            "slot": "0",
+            "type": "t_uint8",
+            "contract": "Initializable",
+            "src": "@openzeppelin/contracts-upgradeable/proxy/utils/Initializable.sol:62",
+            "retypedFrom": "bool"
+          },
+          {
+            "label": "_initializing",
+            "offset": 1,
+            "slot": "0",
+            "type": "t_bool",
+            "contract": "Initializable",
+            "src": "@openzeppelin/contracts-upgradeable/proxy/utils/Initializable.sol:67"
+          },
+          {
+            "label": "__gap",
+            "offset": 0,
+            "slot": "1",
+            "type": "t_array(t_uint256)50_storage",
+            "contract": "ContextUpgradeable",
+            "src": "@openzeppelin/contracts-upgradeable/utils/ContextUpgradeable.sol:36"
+          },
+          {
+            "label": "_owner",
+            "offset": 0,
+            "slot": "51",
+            "type": "t_address",
+            "contract": "OwnableUpgradeable",
+            "src": "@openzeppelin/contracts-upgradeable/access/OwnableUpgradeable.sol:22"
+          },
+          {
+            "label": "__gap",
+            "offset": 0,
+            "slot": "52",
+            "type": "t_array(t_uint256)49_storage",
+            "contract": "OwnableUpgradeable",
+            "src": "@openzeppelin/contracts-upgradeable/access/OwnableUpgradeable.sol:94"
+          },
+          {
+            "label": "lilFarmBoy",
+            "offset": 0,
+            "slot": "101",
+            "type": "t_struct(Nft)5959_storage",
+            "contract": "LilFarmBoyV2",
+            "src": "contracts/main-collection/LilFarmBoyV2.sol:22"
+          },
+          {
+            "label": "currMintPhase",
+            "offset": 0,
+            "slot": "105",
+            "type": "t_enum(Phase)5935",
+            "contract": "LilFarmBoyV2",
+            "src": "contracts/main-collection/LilFarmBoyV2.sol:23"
+          },
+          {
+            "label": "mintPhaseData",
+            "offset": 0,
+            "slot": "106",
+            "type": "t_mapping(t_enum(Phase)5935,t_struct(Mint)5948_storage)",
+            "contract": "LilFarmBoyV2",
+            "src": "contracts/main-collection/LilFarmBoyV2.sol:25"
+          },
+          {
+            "label": "userData",
+            "offset": 0,
+            "slot": "107",
+            "type": "t_mapping(t_address,t_struct(User)5973_storage)",
+            "contract": "LilFarmBoyV2",
+            "src": "contracts/main-collection/LilFarmBoyV2.sol:26"
+          },
+          {
+            "label": "allowedTeamAddress",
+            "offset": 0,
+            "slot": "108",
+            "type": "t_mapping(t_address,t_bool)",
+            "contract": "LilFarmBoyV2",
+            "src": "contracts/main-collection/LilFarmBoyV2.sol:27"
+          },
+          {
+            "label": "isPromo",
+            "offset": 0,
+            "slot": "109",
+            "type": "t_bool",
+            "contract": "LilFarmBoyV2",
+            "src": "contracts/main-collection/LilFarmBoyV2.sol:30"
+          }
+        ],
+        "types": {
+          "t_address": {
+            "label": "address",
+            "numberOfBytes": "20"
+          },
+          "t_array(t_uint256)49_storage": {
+            "label": "uint256[49]",
+            "numberOfBytes": "1568"
+          },
+          "t_array(t_uint256)50_storage": {
+            "label": "uint256[50]",
+            "numberOfBytes": "1600"
+          },
+          "t_bool": {
+            "label": "bool",
+            "numberOfBytes": "1"
+          },
+          "t_bytes32": {
+            "label": "bytes32",
+            "numberOfBytes": "32"
+          },
+          "t_enum(Phase)5935": {
+            "label": "enum ILilFarmBoy.Phase",
+            "members": [
+              "TEAM",
+              "FARMER",
+              "EARLY",
+              "WHITELIST",
+              "PUBLIC"
+            ],
+            "numberOfBytes": "1"
+          },
+          "t_mapping(t_address,t_bool)": {
+            "label": "mapping(address => bool)",
+            "numberOfBytes": "32"
+          },
+          "t_mapping(t_address,t_struct(User)5973_storage)": {
+            "label": "mapping(address => struct ILilFarmBoy.User)",
+            "numberOfBytes": "32"
+          },
+          "t_mapping(t_enum(Phase)5935,t_struct(Mint)5948_storage)": {
+            "label": "mapping(enum ILilFarmBoy.Phase => struct ILilFarmBoy.Mint)",
+            "numberOfBytes": "32"
+          },
+          "t_mapping(t_enum(Phase)5935,t_uint256)": {
+            "label": "mapping(enum ILilFarmBoy.Phase => uint256)",
+            "numberOfBytes": "32"
+          },
+          "t_string_storage": {
+            "label": "string",
+            "numberOfBytes": "32"
+          },
+          "t_struct(Mint)5948_storage": {
+            "label": "struct ILilFarmBoy.Mint",
+            "members": [
+              {
+                "label": "price",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "0"
+              },
+              {
+                "label": "maxSupply",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "1"
+              },
+              {
+                "label": "maxWallet",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "2"
+              },
+              {
+                "label": "totalMinted",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "3"
+              },
+              {
+                "label": "phaseEnd",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "4"
+              },
+              {
+                "label": "merkleRoot",
+                "type": "t_bytes32",
+                "offset": 0,
+                "slot": "5"
+              }
+            ],
+            "numberOfBytes": "192"
+          },
+          "t_struct(Nft)5959_storage": {
+            "label": "struct ILilFarmBoy.Nft",
+            "members": [
+              {
+                "label": "maxSupply",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "0"
+              },
+              {
+                "label": "burned",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "1"
+              },
+              {
+                "label": "treasury",
+                "type": "t_address",
+                "offset": 0,
+                "slot": "2"
+              },
+              {
+                "label": "sale",
+                "type": "t_bool",
+                "offset": 20,
+                "slot": "2"
+              },
+              {
+                "label": "baseUri",
+                "type": "t_string_storage",
+                "offset": 0,
+                "slot": "3"
+              }
+            ],
+            "numberOfBytes": "128"
+          },
+          "t_struct(User)5973_storage": {
+            "label": "struct ILilFarmBoy.User",
+            "members": [
+              {
+                "label": "mintCount",
+                "type": "t_mapping(t_enum(Phase)5935,t_uint256)",
+                "offset": 0,
+                "slot": "0"
+              },
+              {
+                "label": "farmerPhaseAllocation",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "1"
+              },
+              {
+                "label": "farmerPhaseMinted",
+                "type": "t_bool",
+                "offset": 0,
+                "slot": "2"
+              },
+              {
+                "label": "earlyPhaseMinted",
+                "type": "t_bool",
+                "offset": 1,
+                "slot": "2"
+              },
+              {
+                "label": "totalBurned",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "3"
+              }
+            ],
+            "numberOfBytes": "128"
+          },
+          "t_uint256": {
+            "label": "uint256",
+            "numberOfBytes": "32"
+          },
+          "t_uint8": {
+            "label": "uint8",
+            "numberOfBytes": "1"
+          }
+        }
+      }
+    },
+    "0c2956a0756f371357faace63a17938e458899a843de4da8b77fcf8e7ba57fb3": {
+      "address": "0xFe7458847006197A5A320f668d8fB2F6FcB75Dfe",
+      "txHash": "0x8e82bb0aca02459fc4ad36f414359f057bf8cd8828a4645547a213e6edd4a30f",
+      "layout": {
+        "solcVersion": "0.8.17",
+        "storage": [
+          {
+            "label": "_initialized",
+            "offset": 0,
+            "slot": "0",
+            "type": "t_uint8",
+            "contract": "Initializable",
+            "src": "@openzeppelin/contracts-upgradeable/proxy/utils/Initializable.sol:62",
+            "retypedFrom": "bool"
+          },
+          {
+            "label": "_initializing",
+            "offset": 1,
+            "slot": "0",
+            "type": "t_bool",
+            "contract": "Initializable",
+            "src": "@openzeppelin/contracts-upgradeable/proxy/utils/Initializable.sol:67"
+          },
+          {
+            "label": "__gap",
+            "offset": 0,
+            "slot": "1",
+            "type": "t_array(t_uint256)50_storage",
+            "contract": "ContextUpgradeable",
+            "src": "@openzeppelin/contracts-upgradeable/utils/ContextUpgradeable.sol:36"
+          },
+          {
+            "label": "_owner",
+            "offset": 0,
+            "slot": "51",
+            "type": "t_address",
+            "contract": "OwnableUpgradeable",
+            "src": "@openzeppelin/contracts-upgradeable/access/OwnableUpgradeable.sol:22"
+          },
+          {
+            "label": "__gap",
+            "offset": 0,
+            "slot": "52",
+            "type": "t_array(t_uint256)49_storage",
+            "contract": "OwnableUpgradeable",
+            "src": "@openzeppelin/contracts-upgradeable/access/OwnableUpgradeable.sol:94"
+          },
+          {
+            "label": "lilFarmBoy",
+            "offset": 0,
+            "slot": "101",
+            "type": "t_struct(Nft)3398_storage",
+            "contract": "LilFarmBoyV3",
+            "src": "contracts/main-collection/LilFarmBoyV3.sol:22"
+          },
+          {
+            "label": "currMintPhase",
+            "offset": 0,
+            "slot": "105",
+            "type": "t_enum(Phase)3374",
+            "contract": "LilFarmBoyV3",
+            "src": "contracts/main-collection/LilFarmBoyV3.sol:23"
+          },
+          {
+            "label": "mintPhaseData",
+            "offset": 0,
+            "slot": "106",
+            "type": "t_mapping(t_enum(Phase)3374,t_struct(Mint)3387_storage)",
+            "contract": "LilFarmBoyV3",
+            "src": "contracts/main-collection/LilFarmBoyV3.sol:25"
+          },
+          {
+            "label": "userData",
+            "offset": 0,
+            "slot": "107",
+            "type": "t_mapping(t_address,t_struct(User)3412_storage)",
+            "contract": "LilFarmBoyV3",
+            "src": "contracts/main-collection/LilFarmBoyV3.sol:26"
+          },
+          {
+            "label": "allowedTeamAddress",
+            "offset": 0,
+            "slot": "108",
+            "type": "t_mapping(t_address,t_bool)",
+            "contract": "LilFarmBoyV3",
+            "src": "contracts/main-collection/LilFarmBoyV3.sol:27"
+          },
+          {
+            "label": "isPromo",
+            "offset": 0,
+            "slot": "109",
+            "type": "t_bool",
+            "contract": "LilFarmBoyV3",
+            "src": "contracts/main-collection/LilFarmBoyV3.sol:30"
+          },
+          {
+            "label": "haveMintedPromo",
+            "offset": 0,
+            "slot": "110",
+            "type": "t_mapping(t_address,t_bool)",
+            "contract": "LilFarmBoyV3",
+            "src": "contracts/main-collection/LilFarmBoyV3.sol:33"
+          },
+          {
+            "label": "promoMerkle",
+            "offset": 0,
+            "slot": "111",
+            "type": "t_bytes32",
+            "contract": "LilFarmBoyV3",
+            "src": "contracts/main-collection/LilFarmBoyV3.sol:34"
+          },
+          {
+            "label": "isPromoV2",
+            "offset": 0,
+            "slot": "112",
+            "type": "t_bool",
+            "contract": "LilFarmBoyV3",
+            "src": "contracts/main-collection/LilFarmBoyV3.sol:35"
+          }
+        ],
+        "types": {
+          "t_address": {
+            "label": "address",
+            "numberOfBytes": "20"
+          },
+          "t_array(t_uint256)49_storage": {
+            "label": "uint256[49]",
+            "numberOfBytes": "1568"
+          },
+          "t_array(t_uint256)50_storage": {
+            "label": "uint256[50]",
+            "numberOfBytes": "1600"
+          },
+          "t_bool": {
+            "label": "bool",
+            "numberOfBytes": "1"
+          },
+          "t_bytes32": {
+            "label": "bytes32",
+            "numberOfBytes": "32"
+          },
+          "t_enum(Phase)3374": {
+            "label": "enum ILilFarmBoy.Phase",
+            "members": [
+              "TEAM",
+              "FARMER",
+              "EARLY",
+              "WHITELIST",
+              "PUBLIC"
+            ],
+            "numberOfBytes": "1"
+          },
+          "t_mapping(t_address,t_bool)": {
+            "label": "mapping(address => bool)",
+            "numberOfBytes": "32"
+          },
+          "t_mapping(t_address,t_struct(User)3412_storage)": {
+            "label": "mapping(address => struct ILilFarmBoy.User)",
+            "numberOfBytes": "32"
+          },
+          "t_mapping(t_enum(Phase)3374,t_struct(Mint)3387_storage)": {
+            "label": "mapping(enum ILilFarmBoy.Phase => struct ILilFarmBoy.Mint)",
+            "numberOfBytes": "32"
+          },
+          "t_mapping(t_enum(Phase)3374,t_uint256)": {
+            "label": "mapping(enum ILilFarmBoy.Phase => uint256)",
+            "numberOfBytes": "32"
+          },
+          "t_string_storage": {
+            "label": "string",
+            "numberOfBytes": "32"
+          },
+          "t_struct(Mint)3387_storage": {
+            "label": "struct ILilFarmBoy.Mint",
+            "members": [
+              {
+                "label": "price",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "0"
+              },
+              {
+                "label": "maxSupply",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "1"
+              },
+              {
+                "label": "maxWallet",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "2"
+              },
+              {
+                "label": "totalMinted",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "3"
+              },
+              {
+                "label": "phaseEnd",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "4"
+              },
+              {
+                "label": "merkleRoot",
+                "type": "t_bytes32",
+                "offset": 0,
+                "slot": "5"
+              }
+            ],
+            "numberOfBytes": "192"
+          },
+          "t_struct(Nft)3398_storage": {
+            "label": "struct ILilFarmBoy.Nft",
+            "members": [
+              {
+                "label": "maxSupply",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "0"
+              },
+              {
+                "label": "burned",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "1"
+              },
+              {
+                "label": "treasury",
+                "type": "t_address",
+                "offset": 0,
+                "slot": "2"
+              },
+              {
+                "label": "sale",
+                "type": "t_bool",
+                "offset": 20,
+                "slot": "2"
+              },
+              {
+                "label": "baseUri",
+                "type": "t_string_storage",
+                "offset": 0,
+                "slot": "3"
+              }
+            ],
+            "numberOfBytes": "128"
+          },
+          "t_struct(User)3412_storage": {
+            "label": "struct ILilFarmBoy.User",
+            "members": [
+              {
+                "label": "mintCount",
+                "type": "t_mapping(t_enum(Phase)3374,t_uint256)",
+                "offset": 0,
+                "slot": "0"
+              },
+              {
+                "label": "farmerPhaseAllocation",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "1"
+              },
+              {
+                "label": "farmerPhaseMinted",
+                "type": "t_bool",
+                "offset": 0,
+                "slot": "2"
+              },
+              {
+                "label": "earlyPhaseMinted",
+                "type": "t_bool",
+                "offset": 1,
+                "slot": "2"
+              },
+              {
+                "label": "totalBurned",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "3"
+              }
+            ],
+            "numberOfBytes": "128"
+          },
+          "t_uint256": {
+            "label": "uint256",
+            "numberOfBytes": "32"
+          },
+          "t_uint8": {
+            "label": "uint8",
+            "numberOfBytes": "1"
+          }
+        }
+      }
+    },
+    "5638f548574885eac1cbd6a9d909a8dc6cefb2e0aa880cbf1b926ee500bc0b41": {
+      "address": "0x0142E6bC05A7909d6D46DD093101A88fb1Df8df2",
+      "txHash": "0x1c188b40b8d74fccab061d8a989be3594aca849619de872857f33c268e77695e",
+      "layout": {
+        "solcVersion": "0.8.17",
+        "storage": [
+          {
+            "label": "_initialized",
+            "offset": 0,
+            "slot": "0",
+            "type": "t_uint8",
+            "contract": "Initializable",
+            "src": "@openzeppelin/contracts-upgradeable/proxy/utils/Initializable.sol:62",
+            "retypedFrom": "bool"
+          },
+          {
+            "label": "_initializing",
+            "offset": 1,
+            "slot": "0",
+            "type": "t_bool",
+            "contract": "Initializable",
+            "src": "@openzeppelin/contracts-upgradeable/proxy/utils/Initializable.sol:67"
+          },
+          {
+            "label": "__gap",
+            "offset": 0,
+            "slot": "1",
+            "type": "t_array(t_uint256)50_storage",
+            "contract": "ContextUpgradeable",
+            "src": "@openzeppelin/contracts-upgradeable/utils/ContextUpgradeable.sol:36"
+          },
+          {
+            "label": "_owner",
+            "offset": 0,
+            "slot": "51",
+            "type": "t_address",
+            "contract": "OwnableUpgradeable",
+            "src": "@openzeppelin/contracts-upgradeable/access/OwnableUpgradeable.sol:22"
+          },
+          {
+            "label": "__gap",
+            "offset": 0,
+            "slot": "52",
+            "type": "t_array(t_uint256)49_storage",
+            "contract": "OwnableUpgradeable",
+            "src": "@openzeppelin/contracts-upgradeable/access/OwnableUpgradeable.sol:94"
+          },
+          {
+            "label": "lilFarmBoy",
+            "offset": 0,
+            "slot": "101",
+            "type": "t_struct(Nft)3370_storage",
+            "contract": "LilFarmBoyV3",
+            "src": "contracts/main-collection/LilFarmBoyV3.sol:22"
+          },
+          {
+            "label": "currMintPhase",
+            "offset": 0,
+            "slot": "105",
+            "type": "t_enum(Phase)3346",
+            "contract": "LilFarmBoyV3",
+            "src": "contracts/main-collection/LilFarmBoyV3.sol:23"
+          },
+          {
+            "label": "mintPhaseData",
+            "offset": 0,
+            "slot": "106",
+            "type": "t_mapping(t_enum(Phase)3346,t_struct(Mint)3359_storage)",
+            "contract": "LilFarmBoyV3",
+            "src": "contracts/main-collection/LilFarmBoyV3.sol:25"
+          },
+          {
+            "label": "userData",
+            "offset": 0,
+            "slot": "107",
+            "type": "t_mapping(t_address,t_struct(User)3384_storage)",
+            "contract": "LilFarmBoyV3",
+            "src": "contracts/main-collection/LilFarmBoyV3.sol:26"
+          },
+          {
+            "label": "allowedTeamAddress",
+            "offset": 0,
+            "slot": "108",
+            "type": "t_mapping(t_address,t_bool)",
+            "contract": "LilFarmBoyV3",
+            "src": "contracts/main-collection/LilFarmBoyV3.sol:27"
+          },
+          {
+            "label": "isPromo",
+            "offset": 0,
+            "slot": "109",
+            "type": "t_bool",
+            "contract": "LilFarmBoyV3",
+            "src": "contracts/main-collection/LilFarmBoyV3.sol:30"
+          },
+          {
+            "label": "haveMintedPromo",
+            "offset": 0,
+            "slot": "110",
+            "type": "t_mapping(t_address,t_bool)",
+            "contract": "LilFarmBoyV3",
+            "src": "contracts/main-collection/LilFarmBoyV3.sol:33"
+          },
+          {
+            "label": "promoMerkle",
+            "offset": 0,
+            "slot": "111",
+            "type": "t_bytes32",
+            "contract": "LilFarmBoyV3",
+            "src": "contracts/main-collection/LilFarmBoyV3.sol:34"
+          },
+          {
+            "label": "isPromoV2",
+            "offset": 0,
+            "slot": "112",
+            "type": "t_bool",
+            "contract": "LilFarmBoyV3",
+            "src": "contracts/main-collection/LilFarmBoyV3.sol:35"
+          }
+        ],
+        "types": {
+          "t_address": {
+            "label": "address",
+            "numberOfBytes": "20"
+          },
+          "t_array(t_uint256)49_storage": {
+            "label": "uint256[49]",
+            "numberOfBytes": "1568"
+          },
+          "t_array(t_uint256)50_storage": {
+            "label": "uint256[50]",
+            "numberOfBytes": "1600"
+          },
+          "t_bool": {
+            "label": "bool",
+            "numberOfBytes": "1"
+          },
+          "t_bytes32": {
+            "label": "bytes32",
+            "numberOfBytes": "32"
+          },
+          "t_enum(Phase)3346": {
+            "label": "enum ILilFarmBoy.Phase",
+            "members": [
+              "TEAM",
+              "FARMER",
+              "EARLY",
+              "WHITELIST",
+              "PUBLIC"
+            ],
+            "numberOfBytes": "1"
+          },
+          "t_mapping(t_address,t_bool)": {
+            "label": "mapping(address => bool)",
+            "numberOfBytes": "32"
+          },
+          "t_mapping(t_address,t_struct(User)3384_storage)": {
+            "label": "mapping(address => struct ILilFarmBoy.User)",
+            "numberOfBytes": "32"
+          },
+          "t_mapping(t_enum(Phase)3346,t_struct(Mint)3359_storage)": {
+            "label": "mapping(enum ILilFarmBoy.Phase => struct ILilFarmBoy.Mint)",
+            "numberOfBytes": "32"
+          },
+          "t_mapping(t_enum(Phase)3346,t_uint256)": {
+            "label": "mapping(enum ILilFarmBoy.Phase => uint256)",
+            "numberOfBytes": "32"
+          },
+          "t_string_storage": {
+            "label": "string",
+            "numberOfBytes": "32"
+          },
+          "t_struct(Mint)3359_storage": {
+            "label": "struct ILilFarmBoy.Mint",
+            "members": [
+              {
+                "label": "price",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "0"
+              },
+              {
+                "label": "maxSupply",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "1"
+              },
+              {
+                "label": "maxWallet",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "2"
+              },
+              {
+                "label": "totalMinted",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "3"
+              },
+              {
+                "label": "phaseEnd",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "4"
+              },
+              {
+                "label": "merkleRoot",
+                "type": "t_bytes32",
+                "offset": 0,
+                "slot": "5"
+              }
+            ],
+            "numberOfBytes": "192"
+          },
+          "t_struct(Nft)3370_storage": {
+            "label": "struct ILilFarmBoy.Nft",
+            "members": [
+              {
+                "label": "maxSupply",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "0"
+              },
+              {
+                "label": "burned",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "1"
+              },
+              {
+                "label": "treasury",
+                "type": "t_address",
+                "offset": 0,
+                "slot": "2"
+              },
+              {
+                "label": "sale",
+                "type": "t_bool",
+                "offset": 20,
+                "slot": "2"
+              },
+              {
+                "label": "baseUri",
+                "type": "t_string_storage",
+                "offset": 0,
+                "slot": "3"
+              }
+            ],
+            "numberOfBytes": "128"
+          },
+          "t_struct(User)3384_storage": {
+            "label": "struct ILilFarmBoy.User",
+            "members": [
+              {
+                "label": "mintCount",
+                "type": "t_mapping(t_enum(Phase)3346,t_uint256)",
+                "offset": 0,
+                "slot": "0"
+              },
+              {
+                "label": "farmerPhaseAllocation",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "1"
+              },
+              {
+                "label": "farmerPhaseMinted",
+                "type": "t_bool",
+                "offset": 0,
+                "slot": "2"
+              },
+              {
+                "label": "earlyPhaseMinted",
+                "type": "t_bool",
+                "offset": 1,
+                "slot": "2"
+              },
+              {
+                "label": "totalBurned",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "3"
+              }
+            ],
+            "numberOfBytes": "128"
+          },
+          "t_uint256": {
+            "label": "uint256",
+            "numberOfBytes": "32"
+          },
+          "t_uint8": {
+            "label": "uint8",
+            "numberOfBytes": "1"
+          }
+        }
+      }
+    },
+    "70e023489042c0a4795dfd4944ecb9b371bfeadd44e756f252b58febb2e1f2ae": {
+      "address": "0x95FA9B258C6F34211C00271Ca1c9C1FDda774b7F",
+      "txHash": "0x633b5eb66000c4fd246f890efbcfceea4940eba5fbe209e9be531e5b99f5ef92",
+      "layout": {
+        "solcVersion": "0.8.17",
+        "storage": [
+          {
+            "label": "_initialized",
+            "offset": 0,
+            "slot": "0",
+            "type": "t_uint8",
+            "contract": "Initializable",
+            "src": "@openzeppelin/contracts-upgradeable/proxy/utils/Initializable.sol:62",
+            "retypedFrom": "bool"
+          },
+          {
+            "label": "_initializing",
+            "offset": 1,
+            "slot": "0",
+            "type": "t_bool",
+            "contract": "Initializable",
+            "src": "@openzeppelin/contracts-upgradeable/proxy/utils/Initializable.sol:67"
+          },
+          {
+            "label": "__gap",
+            "offset": 0,
+            "slot": "1",
+            "type": "t_array(t_uint256)50_storage",
+            "contract": "ContextUpgradeable",
+            "src": "@openzeppelin/contracts-upgradeable/utils/ContextUpgradeable.sol:36"
+          },
+          {
+            "label": "_owner",
+            "offset": 0,
+            "slot": "51",
+            "type": "t_address",
+            "contract": "OwnableUpgradeable",
+            "src": "@openzeppelin/contracts-upgradeable/access/OwnableUpgradeable.sol:22"
+          },
+          {
+            "label": "__gap",
+            "offset": 0,
+            "slot": "52",
+            "type": "t_array(t_uint256)49_storage",
+            "contract": "OwnableUpgradeable",
+            "src": "@openzeppelin/contracts-upgradeable/access/OwnableUpgradeable.sol:94"
+          },
+          {
+            "label": "lilFarmBoy",
+            "offset": 0,
+            "slot": "101",
+            "type": "t_struct(Nft)7062_storage",
+            "contract": "LilFarmBoyV3",
+            "src": "contracts/main-collection/LilFarmBoyV3.sol:22"
+          },
+          {
+            "label": "currMintPhase",
+            "offset": 0,
+            "slot": "105",
+            "type": "t_enum(Phase)7038",
+            "contract": "LilFarmBoyV3",
+            "src": "contracts/main-collection/LilFarmBoyV3.sol:23"
+          },
+          {
+            "label": "mintPhaseData",
+            "offset": 0,
+            "slot": "106",
+            "type": "t_mapping(t_enum(Phase)7038,t_struct(Mint)7051_storage)",
+            "contract": "LilFarmBoyV3",
+            "src": "contracts/main-collection/LilFarmBoyV3.sol:25"
+          },
+          {
+            "label": "userData",
+            "offset": 0,
+            "slot": "107",
+            "type": "t_mapping(t_address,t_struct(User)7076_storage)",
+            "contract": "LilFarmBoyV3",
+            "src": "contracts/main-collection/LilFarmBoyV3.sol:26"
+          },
+          {
+            "label": "allowedTeamAddress",
+            "offset": 0,
+            "slot": "108",
+            "type": "t_mapping(t_address,t_bool)",
+            "contract": "LilFarmBoyV3",
+            "src": "contracts/main-collection/LilFarmBoyV3.sol:27"
+          },
+          {
+            "label": "isPromo",
+            "offset": 0,
+            "slot": "109",
+            "type": "t_bool",
+            "contract": "LilFarmBoyV3",
+            "src": "contracts/main-collection/LilFarmBoyV3.sol:30"
+          },
+          {
+            "label": "haveMintedPromo",
+            "offset": 0,
+            "slot": "110",
+            "type": "t_mapping(t_address,t_bool)",
+            "contract": "LilFarmBoyV3",
+            "src": "contracts/main-collection/LilFarmBoyV3.sol:33"
+          }
+        ],
+        "types": {
+          "t_address": {
+            "label": "address",
+            "numberOfBytes": "20"
+          },
+          "t_array(t_uint256)49_storage": {
+            "label": "uint256[49]",
+            "numberOfBytes": "1568"
+          },
+          "t_array(t_uint256)50_storage": {
+            "label": "uint256[50]",
+            "numberOfBytes": "1600"
+          },
+          "t_bool": {
+            "label": "bool",
+            "numberOfBytes": "1"
+          },
+          "t_bytes32": {
+            "label": "bytes32",
+            "numberOfBytes": "32"
+          },
+          "t_enum(Phase)7038": {
+            "label": "enum ILilFarmBoy.Phase",
+            "members": [
+              "TEAM",
+              "FARMER",
+              "EARLY",
+              "WHITELIST",
+              "PUBLIC"
+            ],
+            "numberOfBytes": "1"
+          },
+          "t_mapping(t_address,t_bool)": {
+            "label": "mapping(address => bool)",
+            "numberOfBytes": "32"
+          },
+          "t_mapping(t_address,t_struct(User)7076_storage)": {
+            "label": "mapping(address => struct ILilFarmBoy.User)",
+            "numberOfBytes": "32"
+          },
+          "t_mapping(t_enum(Phase)7038,t_struct(Mint)7051_storage)": {
+            "label": "mapping(enum ILilFarmBoy.Phase => struct ILilFarmBoy.Mint)",
+            "numberOfBytes": "32"
+          },
+          "t_mapping(t_enum(Phase)7038,t_uint256)": {
+            "label": "mapping(enum ILilFarmBoy.Phase => uint256)",
+            "numberOfBytes": "32"
+          },
+          "t_string_storage": {
+            "label": "string",
+            "numberOfBytes": "32"
+          },
+          "t_struct(Mint)7051_storage": {
+            "label": "struct ILilFarmBoy.Mint",
+            "members": [
+              {
+                "label": "price",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "0"
+              },
+              {
+                "label": "maxSupply",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "1"
+              },
+              {
+                "label": "maxWallet",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "2"
+              },
+              {
+                "label": "totalMinted",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "3"
+              },
+              {
+                "label": "phaseEnd",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "4"
+              },
+              {
+                "label": "merkleRoot",
+                "type": "t_bytes32",
+                "offset": 0,
+                "slot": "5"
+              }
+            ],
+            "numberOfBytes": "192"
+          },
+          "t_struct(Nft)7062_storage": {
+            "label": "struct ILilFarmBoy.Nft",
+            "members": [
+              {
+                "label": "maxSupply",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "0"
+              },
+              {
+                "label": "burned",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "1"
+              },
+              {
+                "label": "treasury",
+                "type": "t_address",
+                "offset": 0,
+                "slot": "2"
+              },
+              {
+                "label": "sale",
+                "type": "t_bool",
+                "offset": 20,
+                "slot": "2"
+              },
+              {
+                "label": "baseUri",
+                "type": "t_string_storage",
+                "offset": 0,
+                "slot": "3"
+              }
+            ],
+            "numberOfBytes": "128"
+          },
+          "t_struct(User)7076_storage": {
+            "label": "struct ILilFarmBoy.User",
+            "members": [
+              {
+                "label": "mintCount",
+                "type": "t_mapping(t_enum(Phase)7038,t_uint256)",
+                "offset": 0,
+                "slot": "0"
+              },
+              {
+                "label": "farmerPhaseAllocation",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "1"
+              },
+              {
+                "label": "farmerPhaseMinted",
+                "type": "t_bool",
+                "offset": 0,
+                "slot": "2"
+              },
+              {
+                "label": "earlyPhaseMinted",
+                "type": "t_bool",
+                "offset": 1,
+                "slot": "2"
+              },
+              {
+                "label": "totalBurned",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "3"
+              }
+            ],
+            "numberOfBytes": "128"
+          },
+          "t_uint256": {
+            "label": "uint256",
+            "numberOfBytes": "32"
+          },
+          "t_uint8": {
+            "label": "uint8",
+            "numberOfBytes": "1"
+          }
+        }
+      }
+    },
+    "0c7ae5ecff6643fb4e2ed5daf04574fc4ae6814dca248c27a9bebcf5566b2019": {
+      "address": "0x26614739bBFfE64B8bb14b8dBa705FC8E0AE4907",
+      "txHash": "0xd345af97a43e14a22f9f1c1a86411aa8a2526c97c31c36766bf96b416ca83429",
+      "layout": {
+        "solcVersion": "0.8.17",
+        "storage": [
+          {
+            "label": "_initialized",
+            "offset": 0,
+            "slot": "0",
+            "type": "t_uint8",
+            "contract": "Initializable",
+            "src": "@openzeppelin/contracts-upgradeable/proxy/utils/Initializable.sol:62",
+            "retypedFrom": "bool"
+          },
+          {
+            "label": "_initializing",
+            "offset": 1,
+            "slot": "0",
+            "type": "t_bool",
+            "contract": "Initializable",
+            "src": "@openzeppelin/contracts-upgradeable/proxy/utils/Initializable.sol:67"
+          },
+          {
+            "label": "__gap",
+            "offset": 0,
+            "slot": "1",
+            "type": "t_array(t_uint256)50_storage",
+            "contract": "ContextUpgradeable",
+            "src": "@openzeppelin/contracts-upgradeable/utils/ContextUpgradeable.sol:36"
+          },
+          {
+            "label": "_owner",
+            "offset": 0,
+            "slot": "51",
+            "type": "t_address",
+            "contract": "OwnableUpgradeable",
+            "src": "@openzeppelin/contracts-upgradeable/access/OwnableUpgradeable.sol:22"
+          },
+          {
+            "label": "__gap",
+            "offset": 0,
+            "slot": "52",
+            "type": "t_array(t_uint256)49_storage",
+            "contract": "OwnableUpgradeable",
+            "src": "@openzeppelin/contracts-upgradeable/access/OwnableUpgradeable.sol:94"
+          },
+          {
+            "label": "lilFarmBoy",
+            "offset": 0,
+            "slot": "101",
+            "type": "t_struct(Nft)3304_storage",
+            "contract": "LilFarmBoyV3",
+            "src": "contracts/main-collection/LilFarmBoyV3.sol:22"
+          },
+          {
+            "label": "currMintPhase",
+            "offset": 0,
+            "slot": "105",
+            "type": "t_enum(Phase)3280",
+            "contract": "LilFarmBoyV3",
+            "src": "contracts/main-collection/LilFarmBoyV3.sol:23"
+          },
+          {
+            "label": "mintPhaseData",
+            "offset": 0,
+            "slot": "106",
+            "type": "t_mapping(t_enum(Phase)3280,t_struct(Mint)3293_storage)",
+            "contract": "LilFarmBoyV3",
+            "src": "contracts/main-collection/LilFarmBoyV3.sol:25"
+          },
+          {
+            "label": "userData",
+            "offset": 0,
+            "slot": "107",
+            "type": "t_mapping(t_address,t_struct(User)3318_storage)",
+            "contract": "LilFarmBoyV3",
+            "src": "contracts/main-collection/LilFarmBoyV3.sol:26"
+          },
+          {
+            "label": "allowedTeamAddress",
+            "offset": 0,
+            "slot": "108",
+            "type": "t_mapping(t_address,t_bool)",
+            "contract": "LilFarmBoyV3",
+            "src": "contracts/main-collection/LilFarmBoyV3.sol:27"
+          },
+          {
+            "label": "isPromo",
+            "offset": 0,
+            "slot": "109",
+            "type": "t_bool",
+            "contract": "LilFarmBoyV3",
+            "src": "contracts/main-collection/LilFarmBoyV3.sol:30"
+          },
+          {
+            "label": "haveMintedPromo",
+            "offset": 0,
+            "slot": "110",
+            "type": "t_mapping(t_address,t_bool)",
+            "contract": "LilFarmBoyV3",
+            "src": "contracts/main-collection/LilFarmBoyV3.sol:33"
+          }
+        ],
+        "types": {
+          "t_address": {
+            "label": "address",
+            "numberOfBytes": "20"
+          },
+          "t_array(t_uint256)49_storage": {
+            "label": "uint256[49]",
+            "numberOfBytes": "1568"
+          },
+          "t_array(t_uint256)50_storage": {
+            "label": "uint256[50]",
+            "numberOfBytes": "1600"
+          },
+          "t_bool": {
+            "label": "bool",
+            "numberOfBytes": "1"
+          },
+          "t_bytes32": {
+            "label": "bytes32",
+            "numberOfBytes": "32"
+          },
+          "t_enum(Phase)3280": {
+            "label": "enum ILilFarmBoy.Phase",
+            "members": [
+              "TEAM",
+              "FARMER",
+              "EARLY",
+              "WHITELIST",
+              "PUBLIC"
+            ],
+            "numberOfBytes": "1"
+          },
+          "t_mapping(t_address,t_bool)": {
+            "label": "mapping(address => bool)",
+            "numberOfBytes": "32"
+          },
+          "t_mapping(t_address,t_struct(User)3318_storage)": {
+            "label": "mapping(address => struct ILilFarmBoy.User)",
+            "numberOfBytes": "32"
+          },
+          "t_mapping(t_enum(Phase)3280,t_struct(Mint)3293_storage)": {
+            "label": "mapping(enum ILilFarmBoy.Phase => struct ILilFarmBoy.Mint)",
+            "numberOfBytes": "32"
+          },
+          "t_mapping(t_enum(Phase)3280,t_uint256)": {
+            "label": "mapping(enum ILilFarmBoy.Phase => uint256)",
+            "numberOfBytes": "32"
+          },
+          "t_string_storage": {
+            "label": "string",
+            "numberOfBytes": "32"
+          },
+          "t_struct(Mint)3293_storage": {
+            "label": "struct ILilFarmBoy.Mint",
+            "members": [
+              {
+                "label": "price",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "0"
+              },
+              {
+                "label": "maxSupply",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "1"
+              },
+              {
+                "label": "maxWallet",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "2"
+              },
+              {
+                "label": "totalMinted",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "3"
+              },
+              {
+                "label": "phaseEnd",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "4"
+              },
+              {
+                "label": "merkleRoot",
+                "type": "t_bytes32",
+                "offset": 0,
+                "slot": "5"
+              }
+            ],
+            "numberOfBytes": "192"
+          },
+          "t_struct(Nft)3304_storage": {
+            "label": "struct ILilFarmBoy.Nft",
+            "members": [
+              {
+                "label": "maxSupply",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "0"
+              },
+              {
+                "label": "burned",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "1"
+              },
+              {
+                "label": "treasury",
+                "type": "t_address",
+                "offset": 0,
+                "slot": "2"
+              },
+              {
+                "label": "sale",
+                "type": "t_bool",
+                "offset": 20,
+                "slot": "2"
+              },
+              {
+                "label": "baseUri",
+                "type": "t_string_storage",
+                "offset": 0,
+                "slot": "3"
+              }
+            ],
+            "numberOfBytes": "128"
+          },
+          "t_struct(User)3318_storage": {
+            "label": "struct ILilFarmBoy.User",
+            "members": [
+              {
+                "label": "mintCount",
+                "type": "t_mapping(t_enum(Phase)3280,t_uint256)",
+                "offset": 0,
+                "slot": "0"
+              },
+              {
+                "label": "farmerPhaseAllocation",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "1"
+              },
+              {
+                "label": "farmerPhaseMinted",
+                "type": "t_bool",
+                "offset": 0,
+                "slot": "2"
+              },
+              {
+                "label": "earlyPhaseMinted",
+                "type": "t_bool",
+                "offset": 1,
+                "slot": "2"
+              },
+              {
+                "label": "totalBurned",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "3"
+              }
+            ],
+            "numberOfBytes": "128"
+          },
+          "t_uint256": {
+            "label": "uint256",
+            "numberOfBytes": "32"
+          },
+          "t_uint8": {
+            "label": "uint8",
+            "numberOfBytes": "1"
+          }
+        }
+      }
+    }
+  }
+}

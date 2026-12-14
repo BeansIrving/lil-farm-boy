@@ -1,0 +1,95 @@
+# type OwnershipTransferred @entity(immutable: true) {
+#   id: Bytes!
+#   previousOwner: Bytes! # address
+#   newOwner: Bytes! # address
+#   blockNumber: BigInt!
+#   blockTimestamp: BigInt!
+#   transactionHash: Bytes!
+# }
+
+type fundsDeposited @entity(immutable: true) {
+  id: Bytes!
+  depositor: Bytes!
+  token: Bytes!
+  amount: BigInt!
+  reason: Bytes!
+  blockNumber: BigInt!
+  blockTimestamp: BigInt!
+  transactionHash: Bytes!
+}
+
+type fundsRequested @entity(immutable: true) {
+  id: Bytes!
+  requestor: Bytes!
+  name: Bytes!
+  receiver: Int!
+  reason: Bytes!
+  amount: BigInt!
+  blockNumber: BigInt!
+  blockTimestamp: BigInt!
+  transactionHash: Bytes!
+}
+
+type fundsWithdrawn @entity(immutable: true) {
+  id: Bytes!
+  receiver: Int!
+  amount: BigInt!
+  blockNumber: BigInt!
+  blockTimestamp: BigInt!
+  transactionHash: Bytes!
+}
+
+type fundRequestSigned @entity(immutable: true) {
+  id: Bytes!
+  signer: Bytes!
+  isApproved: Boolean!
+  blockNumber: BigInt!
+  blockTimestamp: BigInt!
+  transactionHash: Bytes!
+}
+
+type fundRequestCancelled @entity(immutable: true) {
+  id: Bytes!
+  transactionID: BigInt!
+  blockNumber: BigInt!
+  blockTimestamp: BigInt!
+  transactionHash: Bytes!
+}
+
+type signerRequested @entity(immutable: true) {
+  id: Bytes!
+  transactionID: BigInt!
+  signer: Bytes!
+  name: String!
+  kyc: String!
+  blockNumber: BigInt!
+  blockTimestamp: BigInt!
+  transactionHash: Bytes!
+}
+
+type signerAdded @entity(immutable: true) {
+  id: Bytes!
+  signer: Bytes!
+  name: String!
+  kyc: String!
+  blockNumber: BigInt!
+  blockTimestamp: BigInt!
+  transactionHash: Bytes!
+}
+
+type signerRequestSigned @entity(immutable: true) {
+  id: Bytes!
+  signer: Bytes!
+  isApproved: Boolean!
+  blockNumber: BigInt!
+  blockTimestamp: BigInt!
+  transactionHash: Bytes!
+}
+
+type signerRequestCancelled @entity(immutable: true) {
+  id: Bytes!
+  transactionID: BigInt!
+  blockNumber: BigInt!
+  blockTimestamp: BigInt!
+  transactionHash: Bytes!
+}

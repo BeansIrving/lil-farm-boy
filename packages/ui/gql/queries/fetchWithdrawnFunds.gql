@@ -1,0 +1,10 @@
+query fetchWithdrawnFunds {
+  fundsWithdrawns {
+    id
+    blockTimestamp
+    transactionHash
+    amount
+    receiver
+    blockNumber
+  }
+}

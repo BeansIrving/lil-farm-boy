@@ -1,0 +1,11 @@
+{
+  "compilerOptions": {
+    "baseUrl": ".",
+    "sourceMap": false,
+    "paths": {
+      "@lil-apps": ["./apps/*"],
+      "@lil-packages": ["./packages/*"],
+      "ui": ["./packages/ui"]
+    }
+  }
+}

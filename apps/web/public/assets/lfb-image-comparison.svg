@@ -1,0 +1,33 @@
+
+<?xml version="1.0" encoding="utf-8"?>
+
+<svg version="1.1" id="lfb-comparison" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" >
+
+  <g class="front">
+    <image xmlns:xlink= "http://www.w3.org/1999/xlink" xlink:href="assets/landing-page-farm.svg" />
+  </g>
+  <g class="cursor">
+
+    <circle id="circle-shadow" class="circle-shadow"  cx="0%" cy="0%" r="10%" style="stroke: #fff; fill: transparent; stroke-width: 5;" />
+    <clipPath id="mask" class="mask-circle">
+      <circle id="mask-circle" class="cursor-main" cx="0%" cy="0%" r="10%" style="stroke: #fff; stroke-width: 10;" />
+      <circle id="mask-circle" class="cursor1" cx="0%" cy="0%" r="9%" style="stroke: #fff; stroke-width: 10;" />
+      <circle id="mask-circle" class="cursor2" cx="0%" cy="0%" r="8%" style="stroke: #fff; stroke-width: 10;" />
+      <circle id="mask-circle" class="cursor3" cx="0%" cy="0%" r="7%" style="stroke: #fff; stroke-width: 10;" />
+      <circle id="mask-circle" class="cursor4" cx="0%" cy="0%" r="6%" style="stroke: #fff; stroke-width: 10;" />
+      <circle id="mask-circle" class="cursor5" cx="0%" cy="0%" r="5%" style="stroke: #fff; stroke-width: 10;" />
+      <circle id="mask-circle" class="cursor6" cx="0%" cy="0%" r="4%" style="stroke: #fff; stroke-width: 10;" />
+      <circle id="mask-circle" class="cursor7" cx="0%" cy="0%" r="3%" style="stroke: #fff; stroke-width: 10;" />
+      <circle id="mask-circle" class="cursor8" cx="0%" cy="0%" r="2%" style="stroke: #fff; stroke-width: 10;" />
+      <circle id="mask-circle" class="cursor9" cx="0%" cy="0%" r="1%" style="stroke: #fff; stroke-width: 10;" />
+      <circle id="mask-circle" class="cursor10" cx="0%" cy="0%" r="0.5%" style="stroke: #fff; stroke-width: 10;" />
+    </clipPath>
+ 
+  </g>
+
+  <g clip-path="url(#mask)">
+    <image xmlns:xlink= "http://www.w3.org/1999/xlink" xlink:href="assets/landing-page-tech.svg" style="stroke: #fff; stroke-width: 10;" class="back"/>
+  </g>
+
+
+</svg>

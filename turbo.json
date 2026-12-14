@@ -1,0 +1,66 @@
+{
+  "$schema": "https://turbo.build/schema.json",
+  "pipeline": {
+    "build": {
+      "dependsOn": ["^build"],
+      "outputs": ["dist/**", ".next/**"],
+      "env": [
+        "API_TOKEN",
+        "MONGODB_URI",
+        "NODE_ENV",
+        "MONGODB_DB_NAME",
+        "MONGODB_COLLECTION_NAME",
+        "NEXT_PUBLIC_ALCHEMY_API_KEY",
+        "NEXT_PUBLIC_API_TOKEN",
+        "NEXT_PUBLIC_API_BASE_URL",
+        "PRIVATE_KEY_TESTNET",
+        "PRIVATE_KEY_MAINNET",
+        "NEXT_PUBLIC_WHITEPAPER_URL",
+        "NEXT_PUBLIC_TELEGRAM_URL",
+        "API_KEY_POLYGON",
+        "API_KEY_MAINNET",
+        "TWITTER_CLIENT_ID",
+        "TWITTER_CLIENT_SECRET",
+        "DISCORD_CLIENT_ID",
+        "DISCORD_CLIENT_SECRET",
+        "DISCORD_PUBLIC_KEY",
+        "TWITTER_CLIENT_ID",
+        "TWITTER_CLIENT_SECRET",
+        "TWITTER_ACCESS_TOKEN",
+        "TWITTER_ACCESS_TOKEN_SECRET",
+        "DISCORD_CLIENT_ID",
+        "DISCORD_CLIENT_SECRET",
+        "DISCORD_PUBLIC_KEY",
+        "GOERLI_LIL_FARM_BOY",
+        "TWITTER_CONSUMER_API_KEY",
+        "TWITTER_CONSUMER_SECRET_KEY",
+        "TWITTER_BEARER_TOKEN",
+        "LFB_TWITTER_ID",
+        "JWT_SECRET",
+        "REDIS_HOST",
+        "REDIS_USER",
+        "REDIS_PASSWORD",
+        "NEXT_PUBLIC_LFB_UNREVEALED_IMAGE",
+        "GOERLI_PROOF_OF_FUNDS",
+        "TWITTER_CALLBACK_URL",
+        "DISCORD_CALLBACK_URL",
+        "RESOURCE_URL",
+        "NEXT_PUBLIC_ENV",
+        "RESOURCE_DIR_ACCESS_KEY",
+        "RESOURCE_DIR_SECRET_KEY",
+        "RESOURCE_ASSETS_URL",
+        "NEXT_PUBLIC_RESOURCE_ASSETS_URL",
+        "NEXT_PUBLIC_ENV",
+        "SEPOLIA_LIL_FARM_BOY",
+        "SEPOLIA_PROOF_OF_FUNDS",
+        "API_KEY_BSC"
+      ]
+    },
+    "lint": {
+      "outputs": []
+    },
+    "dev": {
+      "cache": false
+    }
+  }
+}

@@ -1,0 +1,151 @@
+.mySwiperTeam {
+  height: auto;
+  padding-top: 50px;
+  padding-bottom: 50px;
+
+  background-position: center;
+  background-repeat: no-repeat;
+  display: flex;
+  align-items: center;
+}
+
+@media screen and (max-width: 1024px) {
+  .mySwiperTeam {
+    -webkit-mask-image: linear-gradient(
+      90deg,
+      transparent 0%,
+      rgba(0, 0, 0, 1) 0%,
+      rgba(0, 0, 0, 1) 100%,
+      transparent 100%
+    );
+  }
+}
+
+.mySwiperTeam-slide {
+  text-align: center;
+  display: flex;
+  -webkit-box-pack: center;
+  -ms-flex-pack: center;
+  -webkit-justify-content: center;
+  justify-content: center;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  -webkit-align-items: center;
+  align-items: center;
+}
+
+.mySwiperTeam-slide img {
+  display: block;
+}
+
+.flip-card {
+  background-color: transparent;
+  width: 250px;
+  height: auto;
+  perspective: 1000px; /* Remove this if you don't want the 3D effect */
+}
+
+.flip-card-inner {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  text-align: center;
+  transition: transform 0.8s;
+  transform-style: preserve-3d;
+}
+
+.flip-card:hover .flip-card-inner {
+  transform: rotateY(180deg);
+}
+
+.flip-card-front,
+.flip-card-back {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  -webkit-backface-visibility: hidden; /* Safari */
+  backface-visibility: hidden;
+}
+
+.flip-card-back {
+  color: white;
+  transform: rotateY(180deg);
+}
+
+@media screen and (min-width: 375px) {
+  .mySwiperTeam {
+    width: 375px;
+  }
+  .flip-card {
+    background-color: transparent;
+    width: 350px;
+    height: 600px;
+
+    perspective: 1000px; /* Remove this if you don't want the 3D effect */
+  }
+}
+
+@media screen and (min-width: 640px) {
+  .mySwiperTeam {
+    height: auto;
+    width: 640px;
+  }
+}
+
+@media screen and (min-width: 768px) {
+  .mySwiperTeam {
+    height: auto;
+    width: 768px;
+  }
+}
+
+@media screen and (min-width: 1024px) {
+  .mySwiperTeam {
+    height: auto;
+    width: 1024px;
+  }
+}
+
+@media screen and (min-width: 1024px) {
+  .mySwiperTeam {
+    height: auto;
+    width: 1024px;
+  }
+}
+
+@media screen and (min-width: 1280px) {
+  .mySwiperTeam {
+    height: auto;
+    width: 1280px;
+  }
+}
+
+@media screen and (min-width: 1600px) {
+  .mySwiperTeam {
+    height: auto;
+    width: 1600px;
+  }
+}
+
+.mySwiperTeam [class^='swiper-button-']::after {
+  content: '';
+}
+
+.floating {
+  animation-name: floating;
+  animation-duration: 3s;
+  animation-iteration-count: infinite;
+  animation-timing-function: ease-in-out;
+}
+
+@keyframes floating {
+  0% {
+    transform: translate(0, 0px);
+  }
+  50% {
+    transform: translate(0, 20px);
+  }
+  100% {
+    transform: translate(0, 0px);
+  }
+}

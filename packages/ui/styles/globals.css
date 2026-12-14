@@ -1,0 +1,172 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@font-face {
+  font-family: 'RedHatDisplay-Bold';
+  src: url('./fonts/RedHatDisplay-Bold.ttf');
+  font-style: normal;
+  font-weight: 800;
+}
+
+@font-face {
+  font-family: 'RedHatDisplay-Medium';
+  src: url('./fonts/RedHatDisplay-Medium.ttf');
+  font-style: normal;
+  font-weight: 600;
+}
+
+@font-face {
+  font-family: 'RedHatDisplay-Regular';
+  src: url('./fonts/RedHatDisplay-Regular.ttf');
+  font-style: normal;
+  font-weight: 400;
+}
+
+@font-face {
+  font-family: 'Teko-Bold';
+  src: url('./fonts/Teko-Bold.ttf');
+  font-style: normal;
+  font-weight: 800;
+}
+
+@font-face {
+  font-family: 'Teko-Medium';
+  src: url('./fonts/Teko-Medium.ttf');
+  font-style: normal;
+  font-weight: 600;
+}
+
+@font-face {
+  font-family: 'Teko-Regular';
+  src: url('./fonts/Teko-Regular.ttf');
+  font-style: normal;
+  font-weight: 400;
+}
+
+@font-face {
+  font-family: 'Roundo-Bold';
+  src: url('./fonts/Roundo-Bold.otf');
+  font-style: normal;
+  font-weight: 800;
+}
+
+@font-face {
+  font-family: 'Roundo-Medium';
+  src: url('./fonts/Roundo-Medium.otf');
+  font-style: normal;
+  font-weight: 600;
+}
+
+@font-face {
+  font-family: 'Roundo-Regular';
+  src: url('./fonts/Roundo-Regular.otf');
+  font-style: normal;
+  font-weight: 400;
+}
+
+* {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+}
+
+html,
+body {
+  max-width: 100vw;
+}
+
+body {
+  color: rgb(var(--foreground-rgb));
+  background-color: #e3ebea;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+@media (prefers-color-scheme: dark) {
+  html {
+    color-scheme: dark;
+  }
+}
+
+.font-redhat {
+  font-family: 'RedHatDisplay-Regular';
+}
+
+.font-redhat-medium {
+  font-family: 'RedHatDisplay-Medium';
+}
+
+.font-redhat-bold {
+  font-family: 'RedHatDisplay-Bold';
+}
+
+.font-teko {
+  font-family: 'Teko-Regular';
+}
+
+.font-teko-medium {
+  font-family: 'Teko-Medium';
+}
+
+.font-teko-bold {
+  font-family: 'Teko-Bold';
+}
+
+.font-roundo {
+  font-family: 'Roundo-Regular';
+}
+
+.font-roundo-medium {
+  font-family: 'Roundo-Medium';
+}
+
+.font-roundo-bold {
+  font-family: 'Roundo-Bold';
+}
+
+.lfb-image-comparison_svg__back {
+  height: auto;
+  width: 100%;
+  min-height: max-content;
+  min-width: max-content;
+}
+
+.lfb-image-comparison_svg__front {
+  height: auto;
+  width: 100%;
+  min-height: max-content;
+  min-width: max-content;
+}
+
+.cotlin-emotions_svg__emotions,
+.cotlin-emotions_svg___x30_2,
+.cotlin-emotions_svg___x30_3,
+.cotlin-emotions_svg___x30_4,
+.cotlin-emotions_svg___x30_5,
+.cotlin-emotions_svg___x30_6,
+.cotlin-emotions_svg___x30_7,
+.cotlin-emotions_svg___x30_8,
+.cotlin-emotions_svg___x30_9,
+.cotlin-emotions_svg___x31_10,
+.cotlin-emotions_svg___x31_11,
+.cotlin-emotions_svg___x31_12,
+.cotlin-emotions_svg___x31_13,
+.cotlin-emotions_svg___x31_14,
+.cotlin-emotions_svg___x31_15,
+.cotlin-emotions_svg___x31_16,
+.cotlin-emotions_svg___x31_17,
+.cotlin-emotions_svg___x31_18,
+.cotlin-emotions_svg___x31_19,
+.cotlin-emotions_svg___x32_20,
+.cotlin-emotions_svg___x32_21,
+.cotlin-emotions_svg___x32_22,
+.cotlin-emotions_svg___x32_23,
+.cotlin-emotions_svg___x32_24,
+.cotlin-emotions_svg___x32_25,
+#cotlin-emotions_svg__glitch {
+  opacity: 0;
+}

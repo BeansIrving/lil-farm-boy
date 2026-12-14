@@ -1,0 +1,97 @@
+@import 'ui/styles/globals.css';
+
+body {
+  overflow-x: hidden;
+}
+
+.slide {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  width: 15%;
+  margin: 0;
+  padding: 0;
+  position: relative;
+  flex-shrink: 0;
+  user-select: none;
+  transition: ease 600ms;
+  background-attachment: fixed;
+}
+
+.slide-track-left,
+.slide-track-right {
+  display: flex;
+  flex-direction: row;
+  width: 200%;
+}
+
+.slide-track-right {
+  margin-left: -1500px;
+}
+
+.faq-position {
+  position: absolute;
+  top: 50%;
+  left: 5%;
+  transform: translate(-5%, -50%);
+}
+
+#navbar {
+  backdrop-filter: blur(10px);
+}
+
+#section1,
+#section2,
+#section3,
+#section4,
+#section5 {
+  position: relative;
+}
+
+#element {
+  position: absolute;
+  width: 150px;
+  height: 150px;
+  top: 0;
+  left: 0;
+  border-radius: 50%;
+  z-index: 3;
+}
+
+.floating {
+  animation-name: floating;
+  animation-duration: 3s;
+  animation-iteration-count: infinite;
+  animation-timing-function: ease-in-out;
+  margin-left: 30px;
+  margin-top: 5px;
+}
+
+@keyframes floating {
+  0% {
+    transform: translate(0, 0px);
+  }
+  50% {
+    transform: translate(0, 15px);
+  }
+  100% {
+    transform: translate(0, -0px);
+  }
+}
+
+#cotlin-m1_svg__pop-up1,
+#cotlin-m2_svg__pop-up2,
+#cotlin-m3_svg__pop-up3 {
+  opacity: 0;
+}
+
+.faded-corners {
+  -webkit-mask-image: linear-gradient(
+    180deg,
+    transparent 0%,
+    rgba(0, 0, 0, 1) 10%,
+    rgba(0, 0, 0, 1) 90%,
+    transparent 100%
+  );
+}

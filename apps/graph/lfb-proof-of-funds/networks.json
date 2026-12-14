@@ -1,0 +1,8 @@
+{
+  "mainnet": {
+    "ProofOfFund": {
+      "address": "0x4163e2c0517a79319014C3B1db8C3Db44d5aDCD5",
+      "startBlock": 16876887
+    }
+  }
+}
